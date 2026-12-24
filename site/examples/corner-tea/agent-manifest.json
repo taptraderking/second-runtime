@@ -1,0 +1,39 @@
+{
+  "brand": "Corner Tea",
+  "networks": [
+    {
+      "name": "corner_tea",
+      "front_man": "tea_host",
+      "hocon": "./corner_tea.network.json",
+      "description": "Ask about the teas at Corner Tea, how to brew them, fill your basket and place a demo order.",
+      "tags": ["sample", "second-runtime"],
+      "sample_queries": [
+        "What teas do you have?",
+        "How do I brew the Darjeeling?",
+        "Add two masala chai to my basket.",
+        "Place my order."
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "browser://demo",
+    "mock": true,
+    "byok_router": "https://openrouter.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Calls no other site."
+  },
+  "actions": {
+    "version": 1,
+    "module": "./tea.js",
+    "agentTools": ["get_menu", "add_to_basket", "place_order"],
+    "effects": {
+      "read": ["get_menu"],
+      "write": ["add_to_basket"],
+      "irreversible": ["place_order"]
+    }
+  }
+}

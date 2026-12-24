@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "networks": {
+    "second_runtime_lab": {}
+  }
+}

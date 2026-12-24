@@ -1,0 +1,11 @@
+Second Runtime
+Copyright 2026 Sabyasachi Panda
+
+This product was written for the Open Agentic Web Challenge. It implements the
+"Minimum Viable Specification for a Worldwide Agentic Web" (MVP Profile 0.3) by
+Cognizant AI Lab, published under the Apache License 2.0 at
+https://github.com/cognizant-ai-labs/agentic-web
+
+No code from that repository's reference runtime is included. Router presets
+(provider addresses, default model names and key prefixes) and the published
+file shapes follow that repository so that sites interoperate.

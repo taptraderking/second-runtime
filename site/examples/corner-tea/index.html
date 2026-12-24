@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Corner Tea — a sample agentic website on Second Runtime</title>
+  <meta name="description" content="A complete open agentic website in three small files: a tea stall whose two agents read the menu, fill the basket and place a demo order, in your browser.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https: http://localhost:* http://127.0.0.1:*; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="agent-manifest" href="agent-manifest.json">
+  <link rel="stylesheet" href="../../runtime/second-runtime-ui.css">
+  <link rel="stylesheet" href="tea.css">
+</head>
+<body>
+  <header class="bar">
+    <a class="brand" href="./">Corner Tea</a>
+    <a href="../../">A sample site for Second Runtime</a>
+  </header>
+  <main>
+    <section class="intro">
+      <h1>Five teas, one kettle, a stall on the corner.</h1>
+      <p>This page is a complete open agentic website. Its two agents are described in <a href="corner_tea.network.json">one JSON file</a>; they can read the menu, fill the basket and place a demo order, and nothing else. No payment is taken and no tea is sent.</p>
+    </section>
+    <div class="grid">
+      <section aria-labelledby="menu-title">
+        <h2 id="menu-title">Today's teas</h2>
+        <ul id="menu" class="menu"></ul>
+        <h2 id="basket-title">Your basket</h2>
+        <div id="basket" class="basket" aria-live="polite"></div>
+      </section>
+      <section id="assistant" aria-label="Corner Tea assistant"></section>
+    </div>
+  </main>
+  <script type="module" src="tea.js"></script>
+</body>
+</html>

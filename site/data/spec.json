@@ -1,0 +1,704 @@
+{
+  "title": "Minimum Viable Specification for a Worldwide Agentic Web",
+  "profile": "MVP Profile 0.3, 18 November 2026, Cognizant AI Lab",
+  "url": "https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/worldwide_agentic_web_mvp_spec.md",
+  "note": "A digest for search on this page. Each quote is word for word from the specification; the plain-language line and the mapping to code and tests are this project's own.",
+  "passages": [
+    {
+      "id": "conformance",
+      "section": "§1",
+      "anchor": "1-scope-and-conformance",
+      "title": "Another runtime may conform",
+      "quote": "An implementation MAY use different internal libraries or agent frameworks and it conforms when it produces and consumes the same public artifacts and observable behaviors.",
+      "plain": "A site does not have to use the reference runtime. What counts is the published files and what an observer can see the runtime do.",
+      "keywords": [
+        "runtime",
+        "conform",
+        "implementation",
+        "independent",
+        "second",
+        "reference",
+        "portable",
+        "portability"
+      ],
+      "code": "the whole of runtime/second-runtime.js",
+      "test": "tools/census.mjs: every listed network is loaded by this runtime"
+    },
+    {
+      "id": "public",
+      "section": "§1.1",
+      "anchor": "11-intended-use-and-boundaries",
+      "title": "Published instructions are public",
+      "quote": "The published HOCON, including agent instructions, is public by design.",
+      "plain": "Anything in the network file can be read by anyone, like page source. Keep secrets on a server and offer them through a site action or MCP.",
+      "keywords": [
+        "public",
+        "secret",
+        "instructions",
+        "confidential",
+        "hidden",
+        "source"
+      ],
+      "code": "",
+      "test": ""
+    },
+    {
+      "id": "tab",
+      "section": "§1.1",
+      "anchor": "11-intended-use-and-boundaries",
+      "title": "The runtime lives as long as the page",
+      "quote": "The browser runtime operates for the lifetime of the page.",
+      "plain": "Nothing runs after the tab closes. Scheduled or background work needs a hosted service.",
+      "keywords": [
+        "tab",
+        "background",
+        "schedule",
+        "close",
+        "lifetime",
+        "later"
+      ],
+      "code": "",
+      "test": ""
+    },
+    {
+      "id": "json",
+      "section": "§2",
+      "anchor": "2-tenet-one-common-multi-agent-representation",
+      "title": "JSON is the form published for browsers",
+      "quote": "Because JSON is a valid HOCON serialization, a site MAY publish an equivalent, fully resolved JSON document for browser loading.",
+      "plain": "The canonical format is Neuro SAN HOCON, and its resolved JSON form is what a browser loads.",
+      "keywords": [
+        "json",
+        "hocon",
+        "format",
+        "file",
+        "serialization",
+        "network file",
+        "publish"
+      ],
+      "code": "parseNetworkText, resolveNetwork",
+      "test": "parseNetworkText refuses a web page and text that is not JSON"
+    },
+    {
+      "id": "data-only",
+      "section": "§2",
+      "anchor": "2-tenet-one-common-multi-agent-representation",
+      "title": "No local includes or substitutions",
+      "quote": "MUST NOT depend on local includes, environment substitutions, or publisher-only file paths",
+      "plain": "A published network must be complete in itself: no ${...} left to resolve, no paths on the author's computer.",
+      "keywords": [
+        "include",
+        "substitution",
+        "resolved",
+        "environment",
+        "variable",
+        "path",
+        "data-only",
+        "declarative"
+      ],
+      "code": "validateNetwork (UNRESOLVED_SUBSTITUTION)",
+      "test": "validateNetwork rejects what §3.1 says to reject"
+    },
+    {
+      "id": "model-hint",
+      "section": "§2.1",
+      "anchor": "21-minimum-network-content",
+      "title": "Model names are hints",
+      "quote": "Model names and generation settings are hints, and the caller's active router and model policy take precedence when a peer runs in the browser.",
+      "plain": "A network may suggest a model, but the site the visitor is on decides which router and model actually run.",
+      "keywords": [
+        "model",
+        "hint",
+        "llm_config",
+        "model_name",
+        "router",
+        "precedence"
+      ],
+      "code": "SecondRuntime._invokeAgent (model = router.model || hint)",
+      "test": "after Yes the peer's network is fetched by exact name and run here, on the caller's router (§6)"
+    },
+    {
+      "id": "private-named",
+      "section": "§2.1",
+      "anchor": "21-minimum-network-content",
+      "title": "Private context is deny-by-default",
+      "quote": "A network MUST explicitly name fields that may pass downstream or upstream.",
+      "plain": "Private data (sly_data) travels beside the chat, not in it, and crosses to another site only for fields an allow rule names.",
+      "keywords": [
+        "private",
+        "sly_data",
+        "sly",
+        "context",
+        "allow",
+        "downstream",
+        "upstream",
+        "sensitive",
+        "personal"
+      ],
+      "code": "filterPrivate, SecondRuntime._callPeer",
+      "test": "only a private field the calling agent names crosses to a peer, and only named fields come back"
+    },
+    {
+      "id": "fail-closed-capability",
+      "section": "§2.1",
+      "anchor": "21-minimum-network-content",
+      "title": "Unavailable capabilities are reported, not faked",
+      "quote": "The runtime MUST fail closed and report unavailable capabilities clearly; it MUST NOT bypass browser security controls.",
+      "plain": "If a tool cannot be reached from this page, the runtime says so to the agent and in the trace. It never works around CORS.",
+      "keywords": [
+        "unavailable",
+        "capability",
+        "cors",
+        "fail closed",
+        "tool",
+        "missing",
+        "bypass"
+      ],
+      "code": "SecondRuntime._toolsFor (runtime note + UNAVAILABLE_CAPABILITY)",
+      "test": "a declined MCP server is not contacted and its tools are reported unavailable"
+    },
+    {
+      "id": "declarative",
+      "section": "§2.2",
+      "anchor": "22-portable-data-profile",
+      "title": "The network is data, not code",
+      "quote": "The minimum interoperable network definition MUST be declarative data.",
+      "plain": "A caller needs to read data only. Coded tools are an optional extra and are not part of the portable profile.",
+      "keywords": [
+        "declarative",
+        "data",
+        "code",
+        "coded tool",
+        "class",
+        "bundle",
+        "executable"
+      ],
+      "code": "validateNetwork (UNSUPPORTED_EXECUTABLE)",
+      "test": "validateNetwork rejects what §3.1 says to reject"
+    },
+    {
+      "id": "browser",
+      "section": "§3",
+      "anchor": "3-tenet-two-browser-execution-and-site-composition",
+      "title": "The browser is the agent container",
+      "quote": "A conforming runtime MUST be usable from a normal web page and MUST execute the published graph in JavaScript.",
+      "plain": "The agents run in the visitor's browser, from the published file. No agent server is needed.",
+      "keywords": [
+        "browser",
+        "javascript",
+        "page",
+        "server",
+        "execute",
+        "static",
+        "host"
+      ],
+      "code": "SecondRuntime.create, SecondRuntime.run",
+      "test": "the front agent calls a read action and answers; instructions are sent resolved (§6)"
+    },
+    {
+      "id": "validate",
+      "section": "§3.1",
+      "anchor": "31-minimum-runtime-behavior",
+      "title": "Validate before any model call",
+      "quote": "Reject malformed networks, duplicate or missing agent references, an invalid front agent, and unsupported executable definitions before any model call.",
+      "plain": "A broken network never reaches a model: the runtime refuses it first and says why.",
+      "keywords": [
+        "validate",
+        "invalid",
+        "reject",
+        "malformed",
+        "duplicate",
+        "missing",
+        "front agent",
+        "front_man",
+        "reference"
+      ],
+      "code": "validateNetwork, SecondRuntime._compile",
+      "test": "an invalid home network stops before any model call"
+    },
+    {
+      "id": "loop",
+      "section": "§3.1",
+      "anchor": "31-minimum-runtime-behavior",
+      "title": "The agent loop",
+      "quote": "Support model streaming, tool calls, agent-to-agent delegation, error propagation, and bounded conversation history.",
+      "plain": "Agents call tools and each other; errors come back to the caller; the conversation kept is limited.",
+      "keywords": [
+        "loop",
+        "streaming",
+        "delegation",
+        "tool call",
+        "history",
+        "agent",
+        "error"
+      ],
+      "code": "SecondRuntime._invokeAgent, ChatCompletionsRouter._readStream",
+      "test": "delegation: the front agent hands off to an internal agent, which uses a grounded action (§6)"
+    },
+    {
+      "id": "mcp",
+      "section": "§3.1",
+      "anchor": "31-minimum-runtime-behavior",
+      "title": "MCP is the baseline for tools, with approval",
+      "quote": "Ask for user approval before discovering or calling a third-party MCP service.",
+      "plain": "An MCP server on another origin is contacted only after the visitor says yes, both to list its tools and to call one.",
+      "keywords": [
+        "mcp",
+        "tool server",
+        "approval",
+        "discover",
+        "third-party",
+        "tools/list"
+      ],
+      "code": "McpClient, SecondRuntime._mcpTools, SecondRuntime._callMcp",
+      "test": "an MCP server is asked about before discovery and before each call; only listed tools are offered"
+    },
+    {
+      "id": "actions",
+      "section": "§3.1",
+      "anchor": "31-minimum-runtime-behavior",
+      "title": "Site actions: validate, show, ask",
+      "quote": "The runtime MUST validate arguments and show the user the destination and arguments before a write or irreversible operation.",
+      "plain": "A page function an agent may call is checked against its schema. A write is shown before it runs, and an irreversible action waits for the visitor's yes.",
+      "keywords": [
+        "action",
+        "site action",
+        "write",
+        "irreversible",
+        "confirm",
+        "confirmation",
+        "arguments",
+        "schema",
+        "effect",
+        "dialog",
+        "validate"
+      ],
+      "code": "SecondRuntime.registerAction, SecondRuntime._runAction, validateArgs",
+      "test": "an irreversible action asks the visitor first; No runs nothing (§3.1, §5)"
+    },
+    {
+      "id": "unknown-outcome",
+      "section": "§3.1",
+      "anchor": "31-minimum-runtime-behavior",
+      "title": "An interrupted write has an unknown outcome",
+      "quote": "Timeouts and disconnects after a write begins MUST be reported as having an unknown outcome.",
+      "plain": "If a write fails midway, the runtime says it may or may not have happened, and never repeats it by itself.",
+      "keywords": [
+        "unknown",
+        "outcome",
+        "timeout",
+        "retry",
+        "repeat",
+        "disconnect",
+        "write"
+      ],
+      "code": "SecondRuntime._runAction (status unknown)",
+      "test": "a write that fails midway has an unknown outcome and is not repeated (§3.1)"
+    },
+    {
+      "id": "bounds",
+      "section": "§3.1",
+      "anchor": "31-minimum-runtime-behavior",
+      "title": "Execution is bounded",
+      "quote": "Enforce finite limits on composition depth, agent invocations, remote calls, concurrency, and elapsed execution time.",
+      "plain": "Every message has a budget: steps per agent, nesting depth, agent invocations, calls to other sites and total time.",
+      "keywords": [
+        "limit",
+        "budget",
+        "depth",
+        "bound",
+        "cycle",
+        "loop",
+        "max_steps",
+        "timeout",
+        "invocations"
+      ],
+      "code": "DEFAULT_LIMITS, SecondRuntime._checkBudget",
+      "test": "an over-budget request is stopped"
+    },
+    {
+      "id": "cycle",
+      "section": "§3.1",
+      "anchor": "31-minimum-runtime-behavior",
+      "title": "A repeat call is not a cycle",
+      "quote": "repeated invocation of the same agent MUST NOT, by itself, be treated as a cycle.",
+      "plain": "Calling the same helper twice is fine. An agent or network that appears inside its own call chain is a cycle and is stopped.",
+      "keywords": [
+        "cycle",
+        "repeat",
+        "recursion",
+        "chain"
+      ],
+      "code": "SecondRuntime._dispatch, SecondRuntime._callPeer",
+      "test": "an agent calling itself up its own chain is a cycle; calling a helper twice is not"
+    },
+    {
+      "id": "peer-url",
+      "section": "§3.2",
+      "anchor": "32-protocol-for-loading-a-peer-agent-site",
+      "title": "A peer network is a URL that ends in its name",
+      "quote": "A peer network is identified by an HTTP or HTTPS URL whose final path component is its published network name.",
+      "plain": "Take the last part of the URL as the network name and the rest as the site base, then read agent-manifest.json there.",
+      "keywords": [
+        "peer",
+        "partner",
+        "url",
+        "network url",
+        "address",
+        "manifest",
+        "site base",
+        "call another"
+      ],
+      "code": "peerOf, SecondRuntime._loadPeer",
+      "test": "peerOf splits a network URL into site base and name (§3.2)"
+    },
+    {
+      "id": "local-execution",
+      "section": "§3.2",
+      "anchor": "32-protocol-for-loading-a-peer-agent-site",
+      "title": "The peer runs in the caller's browser; the key never goes to it",
+      "quote": "When a user key is active, it is sent only to that router and never to the peer site.",
+      "plain": "Another site's agents run here, on the visitor's model. That site receives only requests for its public files.",
+      "keywords": [
+        "key",
+        "api key",
+        "peer",
+        "router",
+        "leak",
+        "credential",
+        "byok",
+        "safe"
+      ],
+      "code": "SecondRuntime._callPeer, ChatCompletionsRouter.complete",
+      "test": "after Yes the peer's network is fetched by exact name and run here, on the caller's router (§6)"
+    },
+    {
+      "id": "consent",
+      "section": "§3.2",
+      "anchor": "32-protocol-for-loading-a-peer-agent-site",
+      "title": "Consent before each contact",
+      "quote": "By default, it MUST identify the external origin and purpose of the contact and obtain the user's approval before each contact.",
+      "plain": "Before another origin is contacted, the visitor sees which origin and why, and can say no. Always-allow is the visitor's own choice.",
+      "keywords": [
+        "consent",
+        "approval",
+        "ask",
+        "asking",
+        "contact",
+        "origin",
+        "permission",
+        "card",
+        "third-party",
+        "visitor"
+      ],
+      "code": "SecondRuntime._approve",
+      "test": "a peer is contacted only after consent; No sends nothing (§3.2, §5)"
+    },
+    {
+      "id": "exact-name",
+      "section": "§3.2",
+      "anchor": "32-protocol-for-loading-a-peer-agent-site",
+      "title": "Exact name or fail",
+      "quote": "If no exact match exists, it MUST fail rather than select another published network.",
+      "plain": "A caller never runs a different network than the one it asked for.",
+      "keywords": [
+        "exact",
+        "name",
+        "match",
+        "not found",
+        "another network",
+        "resolution"
+      ],
+      "code": "SecondRuntime._loadPeer (NETWORK_NOT_FOUND)",
+      "test": "a network name that is not published exactly fails; no other network is run"
+    },
+    {
+      "id": "files",
+      "section": "§3.3",
+      "anchor": "33-minimum-public-files",
+      "title": "The public files",
+      "quote": "One or more networks with name, front_man, and hocon; top-site LLM router metadata; peer policy; optional brand, MCP, linking, deployment, action, theme, and coded-tool metadata",
+      "plain": "A site publishes agent-manifest.json, the network file it points to and, optionally, links.json. All are plain GETs with CORS enabled.",
+      "keywords": [
+        "files",
+        "agent-manifest.json",
+        "manifest",
+        "front_man",
+        "hocon",
+        "links.json",
+        "cors",
+        "publish",
+        "required",
+        "minimum"
+      ],
+      "code": "SecondRuntime._loadHome, SecondRuntime.inspect",
+      "test": "a manifest network name that does not exist is refused"
+    },
+    {
+      "id": "links",
+      "section": "§3.3",
+      "anchor": "33-minimum-public-files",
+      "title": "Named links; runtime bindings belong to the caller",
+      "quote": "A binding supplied at runtime for an unresolved named peer-network reference is caller-owned and MUST NOT modify the publisher's file.",
+      "plain": "A network may name a partner symbolically. links.json binds the name; a page or visitor may bind it at run time without touching the published file.",
+      "keywords": [
+        "link",
+        "links.json",
+        "link_slots",
+        "slot",
+        "binding",
+        "named",
+        "symbolic"
+      ],
+      "code": "SecondRuntime.bindLink, SecondRuntime._publishedLinks",
+      "test": "a named link is unbound until the page or visitor binds it; a bound link still asks (§3.3)"
+    },
+    {
+      "id": "https",
+      "section": "§3.3",
+      "anchor": "33-minimum-public-files",
+      "title": "HTTPS in production",
+      "quote": "Production deployments MUST use HTTPS; loopback HTTP is acceptable for local development.",
+      "plain": "Public sites use https. http works only for localhost while developing.",
+      "keywords": [
+        "https",
+        "http",
+        "localhost",
+        "loopback",
+        "tls",
+        "secure"
+      ],
+      "code": "SecondRuntime._loadPeer, SecondRuntime.saveProfile",
+      "test": "a saved profile picks the provider from the key, and can be deleted"
+    },
+    {
+      "id": "no-credentials",
+      "section": "§3.4",
+      "anchor": "34-browser-origin-requirements",
+      "title": "Public files are fetched without credentials",
+      "quote": "Public artifact requests MUST NOT include the caller's private credentials.",
+      "plain": "Manifests and network files are fetched with no cookies and no keys.",
+      "keywords": [
+        "credentials",
+        "cookie",
+        "cookies",
+        "fetch",
+        "artifact",
+        "omit"
+      ],
+      "code": "SecondRuntime._getText (credentials: omit)",
+      "test": "after Yes the peer's network is fetched by exact name and run here, on the caller's router (§6)"
+    },
+    {
+      "id": "byok",
+      "section": "§4",
+      "anchor": "4-tenet-three-pluggable-inference",
+      "title": "Bring your own key",
+      "quote": "When BYOK is offered, the user MUST be able to select or enter the permitted router base URL, model, and credential, subject to any supported site model policy.",
+      "plain": "The visitor chooses the router address, the model and the key. The site does not pay for model calls.",
+      "keywords": [
+        "byok",
+        "key",
+        "api key",
+        "provider",
+        "model",
+        "router",
+        "base url",
+        "settings",
+        "pay",
+        "cost",
+        "who pays"
+      ],
+      "code": "SecondRuntime.saveProfile, second-runtime-ui.js (AI model settings)",
+      "test": "a saved profile picks the provider from the key, and can be deleted"
+    },
+    {
+      "id": "key-handling",
+      "section": "§4",
+      "anchor": "4-tenet-three-pluggable-inference",
+      "title": "Where the key may go",
+      "quote": "A conforming runtime MUST NOT place it in URLs, manifests, agent network specification, prompts, action arguments, traces, analytics, or peer-site requests.",
+      "plain": "The key is attached to model requests to the chosen router and appears nowhere else.",
+      "keywords": [
+        "key",
+        "api key",
+        "leak",
+        "trace",
+        "prompt",
+        "url",
+        "where",
+        "credential",
+        "stored",
+        "storage"
+      ],
+      "code": "ChatCompletionsRouter.complete, ChatCompletionsRouter._redact",
+      "test": "the live router streams text and tool calls, and sends the key only to the router"
+    },
+    {
+      "id": "setup-error",
+      "section": "§4",
+      "anchor": "4-tenet-three-pluggable-inference",
+      "title": "A missing key is a clear setup error",
+      "quote": "When the selected router requires a key, a missing key MUST stop the model call with a clear setup error.",
+      "plain": "No silent failure: the page says a key is needed and opens the settings.",
+      "keywords": [
+        "missing key",
+        "setup",
+        "error",
+        "no key",
+        "required"
+      ],
+      "code": "ChatCompletionsRouter.complete (SETUP_REQUIRED)",
+      "test": "a provider that needs a key stops with a setup error before any request"
+    },
+    {
+      "id": "delete-profile",
+      "section": "§4",
+      "anchor": "4-tenet-three-pluggable-inference",
+      "title": "Stored keys can be deleted",
+      "quote": "The user MUST be able to delete stored profiles.",
+      "plain": "One button removes the saved key and settings from the browser.",
+      "keywords": [
+        "delete",
+        "forget",
+        "remove",
+        "profile",
+        "stored",
+        "localstorage",
+        "erase"
+      ],
+      "code": "SecondRuntime.deleteProfile",
+      "test": "a saved profile picks the provider from the key, and can be deleted"
+    },
+    {
+      "id": "untrusted",
+      "section": "§5",
+      "anchor": "5-cross-cutting-security-and-privacy-requirements",
+      "title": "A peer's instructions are untrusted input",
+      "quote": "Peer-network definitions MUST be treated as untrusted input to the caller's inference model.",
+      "plain": "Another site's agent instructions can try to manipulate the model. Validation and consent do not make them safe.",
+      "keywords": [
+        "untrusted",
+        "prompt injection",
+        "injection",
+        "trust",
+        "peer instructions",
+        "manipulate",
+        "security"
+      ],
+      "code": "SecondRuntime._callPeer (peer agents get no page actions and no private context by default)",
+      "test": "after Yes the peer's network is fetched by exact name and run here, on the caller's router (§6)"
+    },
+    {
+      "id": "redirect",
+      "section": "§5",
+      "anchor": "5-cross-cutting-security-and-privacy-requirements",
+      "title": "A redirect is a new destination",
+      "quote": "A redirect to a different origin MUST be treated as a new destination and evaluated under the same consent policy.",
+      "plain": "This runtime does not follow a third-party redirect at all; it reports it.",
+      "keywords": [
+        "redirect",
+        "destination",
+        "origin",
+        "follow"
+      ],
+      "code": "SecondRuntime._getText (redirect: error)",
+      "test": "a third-party redirect is not followed"
+    },
+    {
+      "id": "fail-closed",
+      "section": "§5",
+      "anchor": "5-cross-cutting-security-and-privacy-requirements",
+      "title": "Fail closed",
+      "quote": "the runtime MUST NOT begin or continue that invocation and MUST NOT represent it as successful.",
+      "plain": "What cannot be validated, resolved or authorized does not run, and the failure is reported to the calling agent and shown.",
+      "keywords": [
+        "fail closed",
+        "error",
+        "failure",
+        "denied",
+        "refuse",
+        "visible",
+        "report"
+      ],
+      "code": "SecondRuntime._dispatch",
+      "test": "an origin the manifest does not allow is never contacted or even asked about"
+    },
+    {
+      "id": "owned-writes",
+      "section": "§5",
+      "anchor": "5-cross-cutting-security-and-privacy-requirements",
+      "title": "The runtime owns confirmation",
+      "quote": "The runtime, not the model, owns confirmation.",
+      "plain": "A question the model writes in the chat does not count. The page's own dialog asks, and the receipt is bound to what was shown.",
+      "keywords": [
+        "confirmation",
+        "confirm",
+        "receipt",
+        "model",
+        "dialog",
+        "owns"
+      ],
+      "code": "SecondRuntime._runAction (proposal, receipt)",
+      "test": "an irreversible action runs after Yes and returns a receipt bound to the proposal"
+    },
+    {
+      "id": "observable",
+      "section": "§5",
+      "anchor": "5-cross-cutting-security-and-privacy-requirements",
+      "title": "Observable execution without secrets",
+      "quote": "Implementations SHOULD expose the selected router, contacted origins, agent and tool calls, consent decisions, errors, and action receipts without exposing secrets.",
+      "plain": "The page shows what the agents did. Keys and private values never appear in it.",
+      "keywords": [
+        "trace",
+        "observable",
+        "log",
+        "transparency",
+        "what happened",
+        "audit",
+        "secrets"
+      ],
+      "code": "SecondRuntime.on, second-runtime-ui.js (What the agents did)",
+      "test": "private context reaches actions but never a prompt, a tool result or a trace"
+    },
+    {
+      "id": "pinning",
+      "section": "§7",
+      "anchor": "7-extensions-and-community-opportunities",
+      "title": "Extension: pinning and re-consent",
+      "quote": "Profile fields, hashes, caller pinning, signatures, licensing, attribution, and re-consent when published artifacts change.",
+      "plain": "Listed as future work. This runtime already pins the SHA-256 of each peer network it loads and asks again when the file changes.",
+      "keywords": [
+        "pin",
+        "pinning",
+        "hash",
+        "sha",
+        "changed",
+        "version",
+        "integrity",
+        "re-consent"
+      ],
+      "code": "SecondRuntime._loadPeer (pins)",
+      "test": "a changed peer network asks again, saying that it changed (pinning, §7)"
+    },
+    {
+      "id": "cruse",
+      "section": "§7",
+      "anchor": "7-extensions-and-community-opportunities",
+      "title": "Extension: CRUSE generative interfaces",
+      "quote": "Agent-proposed forms, choices, reports, tables, charts, and action controls that are validated and rendered by the browser runtime.",
+      "plain": "CRUSE is outside the minimum profile. This runtime offers its render_cruse tool and shows tables, choices, forms and reports as text.",
+      "keywords": [
+        "cruse",
+        "render_cruse",
+        "form",
+        "generative ui",
+        "widget",
+        "chart",
+        "choice"
+      ],
+      "code": "presentationToMarkdown, SecondRuntime._toolsFor (render_cruse)",
+      "test": "a network that uses CRUSE gets render_cruse, and what it shows is added to the answer"
+    }
+  ]
+}

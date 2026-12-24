@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Second Runtime — does your agentic website run on a second runtime?</title>
+  <meta name="description" content="An independent, single-file browser runtime for the open agentic web, and a lab that checks whether a published agent network also runs on a runtime other than the one it was built with.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https: http://localhost:* http://127.0.0.1:*; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="agent-manifest" href="agent-manifest.json">
+  <link rel="stylesheet" href="runtime/second-runtime-ui.css">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip" href="#site-url">Skip to the lab</a>
+
+  <header class="top">
+    <a class="brand" href="#top" aria-label="Second Runtime, home">
+      <span class="mark" aria-hidden="true">2</span>
+      <span>Second Runtime</span>
+    </a>
+    <nav aria-label="Sections">
+      <a href="#top">Lab</a>
+      <a href="#census">Census</a>
+      <a href="#use">Use it</a>
+      <a href="#spec">Spec map</a>
+    </nav>
+  </header>
+
+  <main class="layout">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <p class="eyebrow">Open agentic web · <span data-runtime="profile">MVP Profile 0.3</span></p>
+      <h1 id="hero-title">A web standard is real when a second runtime can run it.</h1>
+      <p class="lede">At least <span data-census="refcount">264</span> of the <span data-census="reachable">291</span> agentic websites on the challenge's list ship the same reference runtime. <strong>Second Runtime</strong> is another one, written from the public specification: one readable file, no dependencies, no build step. Give it the address of any agentic website and see whether its agents run here too.</p>
+
+      <form id="check-form" class="check" novalidate>
+        <label for="site-url">Address of an agentic website or of one of its networks</label>
+        <div class="check-row">
+          <input id="site-url" name="site" type="url" inputmode="url" autocomplete="off" spellcheck="false" placeholder="https://your-site.example/your_network">
+          <button id="check-button" class="btn primary" type="submit">Check portability</button>
+        </div>
+        <p id="lab-status" class="lab-status" role="status" aria-live="polite">You are asked before the other site is contacted. Only its public agent files are read.</p>
+      </form>
+
+      <div class="chips" id="examples">
+        <span class="label">Try</span>
+        <button type="button" class="chip strong" id="try-sample">Corner Tea, the bundled sample</button>
+      </div>
+      <div class="chips" id="recent" hidden></div>
+
+      <dl class="stats">
+        <div><dt><span data-census="ran">289</span> of <span data-census="reachable">291</span></dt><dd>published networks on the challenge's public list ran on Second Runtime, unmodified (<span data-census="date">24 Dec 2026</span>)</dd></div>
+        <div><dt>1 file · <span data-runtime="lines">1,300</span> lines</dt><dd>the whole runtime (<span data-runtime="kb">84 KB</span>, unminified, no dependencies). The reference runtime does more, in 37 files and about 2 MB.</dd></div>
+        <div><dt>0 keys needed</dt><dd>a scripted model drives the real runtime until you paste a key of your own. The key never leaves your browser except to your provider.</dd></div>
+      </dl>
+    </section>
+
+      <aside class="assistant" id="assistant" aria-label="Lab assistant">
+        <p class="muted">Starting the runtime…</p>
+        <noscript><p>The assistant and the lab need JavaScript: the runtime is a script that runs in your browser.</p></noscript>
+      </aside>
+
+      <div class="content">
+        <section id="report" class="report" aria-labelledby="report-title" hidden></section>
+
+        <section id="census" aria-labelledby="census-title">
+          <p class="eyebrow">Census</p>
+          <h2 id="census-title">Is the open agentic web portable? We ran all of it.</h2>
+          <p class="lede" id="census-lede">Loading the census…</p>
+          <dl class="tiles">
+            <div class="ok"><dt data-census="ran">289</dt><dd>ran to the end on a second runtime</dd></div>
+            <div class="bad"><dt data-census="blocked">2</dt><dd>have to be refused by any runtime</dd></div>
+            <div><dt data-census="unreachable">2</dt><dd>did not answer that day</dd></div>
+            <div><dt data-census="listed">293</dt><dd>sites on the public list</dd></div>
+          </dl>
+          <div id="census-body"></div>
+        </section>
+
+        <section id="use" aria-labelledby="use-title">
+          <p class="eyebrow">Use it</p>
+          <h2 id="use-title">An agentic website in three files you can read</h2>
+          <p class="lede">No Node, no HOCON build, no coding agent. Write two JSON files by hand, copy the runtime next to your page and register the page's own functions.</p>
+          <ol class="steps">
+            <li>
+              <h3>Publish the manifest and the network</h3>
+              <p><code>agent-manifest.json</code> names each network, its front agent and its file. The network file is the agents: a name, a description, instructions and the tools each may call.</p>
+<pre><code>{
+  "networks": [{ "name": "corner_tea", "front_man": "tea_host",
+                 "hocon": "./corner_tea.network.json" }],
+  "llm_router": { "base_url": "browser://demo", "mock": true,
+                  "byok_router": "https://openrouter.ai/api/v1" },
+  "allowed_peers": [],
+  "actions": { "agentTools": ["get_menu", "place_order"],
+               "effects": { "read": ["get_menu"], "irreversible": ["place_order"] } }
+}</code></pre>
+            </li>
+            <li>
+              <h3>Register what the page can do</h3>
+              <p>An action is a function of your page with a schema and an effect. Reads run at once, a write is shown first, and an irreversible action waits for the visitor's yes. The model cannot change that.</p>
+<pre><code>import { SecondRuntime } from "./runtime/second-runtime.js";
+import { mountAssistant } from "./runtime/second-runtime-ui.js";
+
+const runtime = await SecondRuntime.create({
+  actions: [{
+    name: "place_order", effect: "irreversible",
+    description: "Places the order in the basket.",
+    parameters: { type: "object", properties: {}, additionalProperties: false },
+    handler: () => shop.placeOrder(),
+  }],
+});
+mountAssistant(document.querySelector("#assistant"), runtime);</code></pre>
+            </li>
+            <li>
+              <h3>Host it anywhere static</h3>
+              <p>GitHub Pages works as it is: it already sends the CORS header other agentic sites need to read your public files. Visitors bring their own model key; you pay for nothing.</p>
+              <p><a class="btn quiet" href="examples/corner-tea/">Open Corner Tea, a complete site in three small files</a></p>
+            </li>
+          </ol>
+          <div class="callout">
+            <h3>What it does not do</h3>
+            <ul class="plain">
+              <li>It runs no publisher code: a network with coded tools is refused, as the spec's minimum profile allows.</li>
+              <li>CRUSE presentations are shown as text, not drawn as widgets.</li>
+              <li>It has no cross-site action bridge and no WebMCP; both are outside the minimum profile.</li>
+              <li>It reads the JSON serialization of a network, not HOCON source.</li>
+              <li>Like every browser runtime, it stops when the tab closes.</li>
+            </ul>
+          </div>
+          <p class="muted small">Other agentic websites can call this page's own agents at <code data-network-url>…/second_runtime_lab</code>. Version <span data-runtime="version">0.1.0</span>, Apache-2.0.</p>
+        </section>
+
+        <section id="spec" aria-labelledby="spec-title">
+          <p class="eyebrow">Spec map</p>
+          <h2 id="spec-title">Each rule, where it lives in the code, and the test that holds it</h2>
+          <p class="lede">The runtime was written against the specification's text. This table is the trace: the rule word for word, the function that implements it, and the test in <code>tests/runtime.test.mjs</code> that fails if it stops being true.</p>
+          <div id="spec-body"></div>
+        </section>
+      </div>
+  </main>
+
+  <footer class="foot">
+    <p><strong>Second Runtime</strong> is an entry to the Open Agentic Web Challenge. It is not affiliated with Cognizant, MIT, Mozilla or AWS, and it is not the challenge's conformance check.</p>
+    <p>
+      <a href="agent-manifest.json">agent-manifest.json</a>
+      <a href="second_runtime_lab.network.json">network file</a>
+      <a href="runtime/second-runtime.js">runtime source</a>
+      <a href="data/census.json">census data</a>
+      <a href="https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/worldwide_agentic_web_mvp_spec.md" target="_blank" rel="noopener noreferrer">the specification</a>
+    </p>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

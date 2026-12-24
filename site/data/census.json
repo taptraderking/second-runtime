@@ -1,0 +1,6725 @@
+{
+ "generated": "2026-12-24T17:17:21.020Z",
+ "source": {
+  "list": "https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/agentic_websites.md",
+  "rows": 293
+ },
+ "runtime": {
+  "name": "Second Runtime",
+  "version": "0.1.0",
+  "profile": "MVP Profile 0.3"
+ },
+ "method": "Each listed site's agent-manifest.json, network file and links.json were fetched once with an Origin header from another site, as a browser would, and run through Second Runtime's validator and portability analysis. Each network that passed validation was then run once on Second Runtime with a scripted probe model (every agent calls each of its tools once, then answers), from the files already fetched: no model was called and no other site was contacted. A site that did not answer on the day is counted as unreachable, not as failing.",
+ "totals": {
+  "listed": 293,
+  "reachable": 291,
+  "runs": 286,
+  "partial": 3,
+  "blocked": 2,
+  "probe_completed": 289,
+  "probe_failed": 0,
+  "unreachable": 2
+ },
+ "shape": {
+  "analysed": 289,
+  "agents_total": 585,
+  "single_agent": 117,
+  "with_page_actions": 154,
+  "with_partners": 143,
+  "with_mcp": 13,
+  "with_cruse": 231,
+  "with_private_rules": 43,
+  "with_link_slots": 8,
+  "with_commondefs": 260,
+  "with_coded_tools": 0,
+  "with_toolbox_tools": 2,
+  "ships_reference_runtime": 264,
+  "router": {
+   "BYOK": 216,
+   "scripted default + BYOK": 8,
+   "publisher-funded": 64,
+   "not declared": 1
+  },
+  "router_hosts": {
+   "api.openai.com": 3,
+   "api.otari.ai": 203,
+   "deadline-desk-agent.pages.dev": 1,
+   "retrofit.thecreativetoken.com": 1,
+   "spare-hours-agent.pages.dev": 1,
+   "openrouter.ai": 5,
+   "aphrogenes.com": 1,
+   "lab-ai.komalvardhan.com": 3,
+   "flightrights-desk.bedir-ai.workers.dev": 1,
+   "disruption-ledger.bedir-ai.workers.dev": 1,
+   "lingo-bridge-271272218381.us-central1.run.app": 1,
+   "api.groq.com": 1,
+   "petri-agents.vercel.app": 1,
+   "one-notice.sweet-mode-34ca.workers.dev": 1,
+   "soi-reader.maatonbase.workers.dev": 1,
+   "conveyor-courier.pages.dev": 2,
+   "infer.banksyai.com": 5,
+   "rulecard-llm.vercel.app": 1,
+   "tasleem-handover.vercel.app": 1,
+   "trido.vercel.app": 1,
+   "arbiter.guildstreet.site": 1,
+   "access-relay-962205274260.asia-south1.run.app": 1,
+   "fleet-llm.whyiyhw.com": 2,
+   "harbor.tororank.com": 2,
+   "w3gent.vercel.app": 1,
+   "voltparts-agentic.vercel.app": 1,
+   "mendwell-agentic.vercel.app": 1,
+   "agenttrust-api-vbtk.onrender.com": 1,
+   "router.shambalink.codewitheugene.top": 1,
+   "scilab-12-368646961693.asia-southeast1.run.app": 1,
+   "firm-offer.pages.dev": 4,
+   "porden-merchant.vercel.app": 1,
+   "porden-courier.vercel.app": 1,
+   "blanc-travel.pages.dev": 1,
+   "alderfield-airport.pages.dev": 1,
+   "larkspur-air.pages.dev": 1,
+   "windbell-grand.pages.dev": 1,
+   "a1-neet-mastery-cbt-368646961693.asia-southeast1.run.app": 1,
+   "study-ai-3195.ai.studio": 1,
+   "news.packetwraith.site": 1,
+   "signalcheckerhq.org": 1,
+   "radar-natalidad-agents.vercel.app": 1,
+   "mi-cole-2030.vercel.app": 1,
+   "al-limite-agent.vercel.app": 1,
+   "pide-el-expediente.vercel.app": 1,
+   "plateletflow-central.vercel.app": 1,
+   "lostline.vercel.app": 1,
+   "calder-airport-lost.vercel.app": 1,
+   "calder-metro-lost.vercel.app": 1,
+   "riverside-stadium-lost.vercel.app": 1,
+   "bluecab-lost.vercel.app": 1,
+   "hk-cognizant-agenticweb.fly.dev": 1,
+   "zerobots.network": 2
+  },
+  "median_instruction_chars": 4380
+ },
+ "findings": {
+  "tools.toolbox": 2,
+  "network.malformed": 1,
+  "peers.loopback": 1,
+  "manifest.networks": 1
+ },
+ "sites": [
+  {
+   "name": "The Open Agentic Web Challenge",
+   "site": "https://worldwideagenticweb.org/",
+   "network_url": "https://worldwideagenticweb.org/wp-content/plugins/wwaw-agent-widget/assets/worldwide_agentic_web_widget/v1.0.9/worldwide_agentic_web_widget",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 1,
+   "flags": [],
+   "reference_runtime": false,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 1,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Shutdown Clerk",
+   "site": "https://shutdown-clerk.pages.dev/",
+   "network_url": "https://shutdown-clerk.pages.dev/shutdown_clerk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 4,
+   "actions": 0,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 4,
+    "model_requests": 5,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Plainly (agentic edition)",
+   "site": "https://sainath998.github.io/plainly-agent/",
+   "network_url": "https://sainath998.github.io/plainly-agent/plainly_document_helper",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Agent Customs",
+   "site": "https://montbaga.github.io/agent-customs/",
+   "network_url": "https://montbaga.github.io/agent-customs/agent_customs",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 6,
+   "peers": 2,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 6,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Agent Atlas",
+   "site": "https://agent-atlas-phi.vercel.app/",
+   "network_url": "https://agent-atlas-phi.vercel.app/agent_atlas",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 1,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 1,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Three Numbers",
+   "site": "https://ledenti.github.io/trois-nombres/",
+   "network_url": "https://ledenti.github.io/trois-nombres/three_numbers",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 3,
+   "actions": 0,
+   "peers": 1,
+   "mcps": 1,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 3,
+    "model_requests": 4,
+    "unavailable": 1,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "NandaSeal Trust Studio",
+   "site": "https://cocvn157.github.io/nanda-seal/",
+   "network_url": "https://cocvn157.github.io/nanda-seal/nanda_seal_verifier",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 4,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": false,
+   "probe": {
+    "completed": true,
+    "agents": 4,
+    "model_requests": 5,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Deadline Desk",
+   "site": "https://deadline-desk-agent.pages.dev/",
+   "network_url": "https://deadline-desk-agent.pages.dev/deadline_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 1,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 1,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Agent Crash Test",
+   "site": "https://d3c7h3snp0n4hj.cloudfront.net/",
+   "network_url": "https://d3c7h3snp0n4hj.cloudfront.net/agent_crash_test",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 3,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 3,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "ScopeGate Studio",
+   "site": "https://cocvn157.github.io/scopegate-studio/",
+   "network_url": "https://cocvn157.github.io/scopegate-studio/scopegate_broker",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 4,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": false,
+   "probe": {
+    "completed": true,
+    "agents": 4,
+    "model_requests": 5,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "MeshWeave Studio",
+   "site": "https://cocvn157.github.io/meshweave-studio/",
+   "network_url": "https://cocvn157.github.io/meshweave-studio/meshweave_composer",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 4,
+   "actions": 0,
+   "peers": 2,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": false,
+   "probe": {
+    "completed": true,
+    "agents": 4,
+    "model_requests": 6,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Retrofit",
+   "site": "https://retrofit.thecreativetoken.com/",
+   "network_url": "https://retrofit.thecreativetoken.com/retrofit_guide",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 0,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "2-networks"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Citation Mirror",
+   "site": "https://citation-mirror.vercel.app/",
+   "network_url": "https://citation-mirror.vercel.app/citation_mirror",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 3,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 3,
+    "model_requests": 5,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Spare Hours",
+   "site": "https://spare-hours-agent.pages.dev/",
+   "network_url": "https://spare-hours-agent.pages.dev/spare_hours",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "BacaJelas",
+   "site": "https://bacajelas-agentic.web.app/",
+   "network_url": "https://bacajelas-agentic.web.app/bacajelas",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 4,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": false,
+   "probe": {
+    "completed": true,
+    "agents": 4,
+    "model_requests": 5,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Overlap",
+   "site": "https://overlap-ana.vercel.app/",
+   "network_url": "https://overlap-ana.vercel.app/overlap_pass",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "2-networks"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 1,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "AegisWeave",
+   "site": "https://pecopeko.github.io/aegisweave/",
+   "network_url": "https://pecopeko.github.io/aegisweave/aegisweave_hub",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 4,
+   "actions": 5,
+   "peers": 2,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": false,
+   "probe": {
+    "completed": true,
+    "agents": 4,
+    "model_requests": 5,
+    "unavailable": 5,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "FactGate",
+   "site": "https://factgate.vercel.app/",
+   "network_url": "https://factgate.vercel.app/factgate",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 4,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 1,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 4,
+    "model_requests": 5,
+    "unavailable": 1,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Recalled?",
+   "site": "https://chen931222.github.io/recalled/",
+   "network_url": "https://chen931222.github.io/recalled/recall_check",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Memory Policy Audit",
+   "site": "https://skybleak333.github.io/memory-policy-audit/agents/",
+   "network_url": "https://skybleak333.github.io/memory-policy-audit/agents/policy_audit",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Kasirku — Rumah Arny",
+   "site": "https://kasirku.trade/toko/rumah-arny",
+   "network_url": "https://kasirku.trade/toko/rumah-arny/shop_assistant",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Brief Desk",
+   "site": "https://agenticsystemcore.com/desk/",
+   "network_url": "https://agenticsystemcore.com/desk/brief_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 0,
+   "peers": 2,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Rayo",
+   "site": "https://akshit9162.github.io/rayo/",
+   "network_url": "https://akshit9162.github.io/rayo/rayo",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 5,
+   "peers": 4,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 4,
+    "unavailable": 5,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Trip Relay",
+   "site": "https://pham-canh.github.io/trip-relay/",
+   "network_url": "https://pham-canh.github.io/trip-relay/skyline_air",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 0,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "BEZEN Reader",
+   "site": "https://bezen-reader.netlify.app/",
+   "network_url": "https://bezen-reader.netlify.app/bezen_reader",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 4,
+   "actions": 1,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 4,
+    "model_requests": 5,
+    "unavailable": 1,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Holovessel 络宇",
+   "site": "https://aphrogenes.com/holovessel/",
+   "network_url": "https://aphrogenes.com/holovessel/holovessel",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 4,
+   "actions": 0,
+   "peers": 4,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 4,
+    "model_requests": 5,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "RungLab Trust Peer",
+   "site": "https://agentic.runglab.dev/",
+   "network_url": "https://agentic.runglab.dev/runglab_trust_peer",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 4,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 4,
+    "model_requests": 5,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Bounty Desk",
+   "site": "https://jdz-green.github.io/bounty-desk/",
+   "network_url": "https://jdz-green.github.io/bounty-desk/bounty_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 3,
+   "actions": 0,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "OpenRFQ Procurement Desk",
+   "site": "https://lab-buyer.komalvardhan.com/",
+   "network_url": "https://lab-buyer.komalvardhan.com/procurement_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 0,
+   "peers": 5,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "OpenRFQ Supplier A",
+   "site": "https://lab-sa.komalvardhan.com/",
+   "network_url": "https://lab-sa.komalvardhan.com/supplier_a",
+   "verdict": "partial",
+   "reason": "A toolbox tool exists only in one runtime",
+   "agents": 1,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "toolbox",
+    "2-networks"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 1,
+    "unavailable": 1,
+    "error": null
+   },
+   "findings": [
+    "tools.toolbox"
+   ]
+  },
+  {
+   "name": "OpenRFQ Supplier B",
+   "site": "https://lab-sb.komalvardhan.com/",
+   "network_url": "https://lab-sb.komalvardhan.com/supplier_b",
+   "verdict": "partial",
+   "reason": "A toolbox tool exists only in one runtime",
+   "agents": 1,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "toolbox"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 1,
+    "unavailable": 1,
+    "error": null
+   },
+   "findings": [
+    "tools.toolbox"
+   ]
+  },
+  {
+   "name": "VoiceLoom",
+   "site": "https://linhnguyen-gt.github.io/voiceloom/",
+   "network_url": "https://linhnguyen-gt.github.io/voiceloom/voiceloom",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 2,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "FlightRights Desk",
+   "site": "https://flightrights-desk.bedir-ai.workers.dev/",
+   "network_url": "https://flightrights-desk.bedir-ai.workers.dev/flightrights_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 0,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Disruption Ledger",
+   "site": "https://disruption-ledger.bedir-ai.workers.dev/",
+   "network_url": "https://disruption-ledger.bedir-ai.workers.dev/disruption_verifier",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "AgentGuard",
+   "site": "https://ahmed-za55.github.io/agentguard/",
+   "network_url": "https://ahmed-za55.github.io/agentguard/agentguard",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 4,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 4,
+    "model_requests": 5,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "RxGuard Commons",
+   "site": "https://ihnpop.github.io/rxguard-commons/",
+   "network_url": "https://ihnpop.github.io/rxguard-commons/rxguard_commons",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 4,
+   "actions": 8,
+   "peers": 3,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": false,
+   "probe": {
+    "completed": true,
+    "agents": 4,
+    "model_requests": 5,
+    "unavailable": 8,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "TrustDesk",
+   "site": "https://ghea12.github.io/trustdesk/",
+   "network_url": "https://ghea12.github.io/trustdesk/trustdesk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 5,
+   "actions": 0,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 5,
+    "model_requests": 7,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "AgenticFab",
+   "site": "https://kietvt3195.github.io/agentic-fab/",
+   "network_url": "https://kietvt3195.github.io/agentic-fab/agentic_fab",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 4,
+   "actions": 5,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": false,
+   "probe": {
+    "completed": true,
+    "agents": 4,
+    "model_requests": 5,
+    "unavailable": 5,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Readout",
+   "site": "https://trial-readout.pages.dev/",
+   "network_url": "https://trial-readout.pages.dev/drug_catalyst_explainer",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 3,
+   "actions": 0,
+   "peers": 2,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 3,
+    "model_requests": 4,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Endpoint Primer",
+   "site": "https://endpoint-primer.pages.dev/",
+   "network_url": "https://endpoint-primer.pages.dev/endpoint_primer",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "VektorZero Labs",
+   "site": "https://labs.ecosy.pro/",
+   "network_url": "https://labs.ecosy.pro/vektorzero_security",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 4,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 4,
+    "model_requests": 5,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "SpendLens Desk",
+   "site": "https://lenhihaoseo.github.io/spendlens-desk/",
+   "network_url": "https://lenhihaoseo.github.io/spendlens-desk/spendlens_advisor",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 0,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Pricing Beacon",
+   "site": "https://pricing-beacon-hub.github.io/",
+   "network_url": "https://pricing-beacon-hub.github.io/pricing_beacon",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 1,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 1,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Lantern Lane",
+   "site": "https://jottuyhoa2-beep.github.io/night-market-agents/",
+   "network_url": "https://jottuyhoa2-beep.github.io/night-market-agents/lantern_lane_guide",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 3,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "LicenseLedger",
+   "site": "https://kevin9327.github.io/license-ledger/",
+   "network_url": "https://kevin9327.github.io/license-ledger/license_ledger",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 0,
+   "peers": 2,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Speciate",
+   "site": "https://machmoon.github.io/speciate/",
+   "network_url": "https://machmoon.github.io/speciate/speciate_lab",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Lingo Bridge",
+   "site": "https://lingo-bridge-271272218381.us-central1.run.app/",
+   "network_url": "https://lingo-bridge-271272218381.us-central1.run.app/lingo_bridge",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 3,
+   "actions": 0,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 3,
+    "model_requests": 4,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Gatehouse",
+   "site": "https://zuhairhalawa.github.io/gatehouse/",
+   "network_url": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 3,
+   "actions": 0,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 3,
+    "model_requests": 4,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Second Helping",
+   "site": "https://second-helping-delta.vercel.app/",
+   "network_url": "https://second-helping-delta.vercel.app/second_helping",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 3,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Extension Release Review",
+   "site": "https://extension-release-review.defcronyke.workers.dev/agent/",
+   "network_url": "https://extension-release-review.defcronyke.workers.dev/agent/extension_release_review",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 1,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Harborlight Library of Things",
+   "site": "https://harborlight-2nu.pages.dev/",
+   "network_url": "https://harborlight-2nu.pages.dev/harborlight",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Harborlight Repair Café",
+   "site": "https://repaircafe.pages.dev/",
+   "network_url": "https://repaircafe.pages.dev/repaircafe",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Pinned",
+   "site": "https://kaushik-srinivasan.github.io/pinned/",
+   "network_url": "https://kaushik-srinivasan.github.io/pinned/pinned_index",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "NetTriage",
+   "site": "https://nettriage.nettriage.workers.dev/",
+   "network_url": "https://nettriage.nettriage.workers.dev/net_triage",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Face Value",
+   "site": "https://namkg-blip.github.io/face-value/",
+   "network_url": "https://namkg-blip.github.io/face-value/face_value_check",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 3,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Petri",
+   "site": "https://petri-agents.vercel.app/",
+   "network_url": "https://petri-agents.vercel.app/petri",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Lot Trace Chain — Ridgeline Enclosures",
+   "site": "https://ridgeline-enclosures.pages.dev/",
+   "network_url": "https://ridgeline-enclosures.pages.dev/ridgeline_trace",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 0,
+   "peers": 3,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Brightcoat Finishing (Lot Trace Chain)",
+   "site": "https://brightcoat-finishing.pages.dev/",
+   "network_url": "https://brightcoat-finishing.pages.dev/brightcoat_lots",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Kestrel Powder Co. (Lot Trace Chain)",
+   "site": "https://kestrel-powder.pages.dev/",
+   "network_url": "https://kestrel-powder.pages.dev/kestrel_powder",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Northbar Steel (Lot Trace Chain)",
+   "site": "https://northbar-steel.pages.dev/",
+   "network_url": "https://northbar-steel.pages.dev/northbar_coils",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Ankommen arrival desk",
+   "site": "https://ankommen-desk.pages.dev/",
+   "network_url": "https://ankommen-desk.pages.dev/arrival_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 0,
+   "peers": 4,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Ankommen registration guide",
+   "site": "https://ankommen-registration.pages.dev/",
+   "network_url": "https://ankommen-registration.pages.dev/registration_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Ankommen health insurance guide",
+   "site": "https://ankommen-insurance.pages.dev/",
+   "network_url": "https://ankommen-insurance.pages.dev/insurance_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Ankommen bank account guide",
+   "site": "https://ankommen-bank.pages.dev/",
+   "network_url": "https://ankommen-bank.pages.dev/bank_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Ankommen residence permit guide",
+   "site": "https://ankommen-permit.pages.dev/",
+   "network_url": "https://ankommen-permit.pages.dev/permit_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "GridShift Desk",
+   "site": "https://gridshift-desk-262249810904.us-central1.run.app/",
+   "network_url": "https://gridshift-desk-262249810904.us-central1.run.app/gridshift_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 3,
+   "actions": 0,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 3,
+    "model_requests": 4,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "CarbonPulse Oracle",
+   "site": "https://carbonpulse-oracle-262249810904.us-central1.run.app/",
+   "network_url": "https://carbonpulse-oracle-262249810904.us-central1.run.app/carbon_oracle",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "QuakeShield Desk",
+   "site": "https://ngominhtam1998.github.io/quakeshield-desk/",
+   "network_url": "https://ngominhtam1998.github.io/quakeshield-desk/quakeshield_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 3,
+   "actions": 0,
+   "peers": 3,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 3,
+    "model_requests": 4,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "TripSteward Concierge",
+   "site": "https://pnrs.is-a.dev/tripsteward/",
+   "network_url": "https://pnrs.is-a.dev/tripsteward/tripsteward_concierge",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 3,
+   "actions": 0,
+   "peers": 2,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 3,
+    "model_requests": 4,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "CityGlide Autonomous Fleet",
+   "site": "https://pnrs.is-a.dev/rides/",
+   "network_url": "https://pnrs.is-a.dev/rides/cityglide_transfer",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 1,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "MetroPass Experiences",
+   "site": "https://pnrs.is-a.dev/experiences/",
+   "network_url": "https://pnrs.is-a.dev/experiences/metropass_experiences",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 1,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "ArcadeGuild",
+   "site": "https://joyy28879-netizen.github.io/indie-arcade-agentic/",
+   "network_url": "https://joyy28879-netizen.github.io/indie-arcade-agentic/arcade_concierge",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 4,
+   "actions": 0,
+   "peers": 2,
+   "mcps": 0,
+   "flags": [
+    "cruse",
+    "2-networks"
+   ],
+   "reference_runtime": false,
+   "probe": {
+    "completed": true,
+    "agents": 4,
+    "model_requests": 6,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "CommonTable",
+   "site": "https://commontable.pages.dev/",
+   "network_url": "https://commontable.pages.dev/commontable",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 4,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "CommonTable official creditors desk",
+   "site": "https://commontable-occ.pages.dev/",
+   "network_url": "https://commontable-occ.pages.dev/occ_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "CommonTable bondholders desk",
+   "site": "https://commontable-bondholders.pages.dev/",
+   "network_url": "https://commontable-bondholders.pages.dev/bondholders_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "CommonTable Ethiopia desk",
+   "site": "https://commontable-ethiopia.pages.dev/",
+   "network_url": "https://commontable-ethiopia.pages.dev/ministry_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "CommonTable IMF desk",
+   "site": "https://commontable-imf.pages.dev/",
+   "network_url": "https://commontable-imf.pages.dev/imf_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Agent Porter",
+   "site": "https://agent-porter-site.vercel.app/",
+   "network_url": "https://agent-porter-site.vercel.app/agent_porter",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 14,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 4,
+    "unavailable": 14,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "SVA Open Agentic Web Node",
+   "site": "https://eyeoverthink.github.io/sva-agentic-web/",
+   "network_url": "https://eyeoverthink.github.io/sva-agentic-web/sva_verifier_hub",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 4,
+   "actions": 4,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": false,
+   "probe": {
+    "completed": true,
+    "agents": 4,
+    "model_requests": 5,
+    "unavailable": 4,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "RecallDesk",
+   "site": "https://webinstudio-plugins.github.io/recalldesk/",
+   "network_url": "",
+   "verdict": "unreachable",
+   "reason": "agent-manifest.json answered 404",
+   "agents": 0,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [],
+   "findings": []
+  },
+  {
+   "name": "One Notice",
+   "site": "https://one-notice.sweet-mode-34ca.workers.dev/",
+   "network_url": "https://one-notice.sweet-mode-34ca.workers.dev/one_notice",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 3,
+   "actions": 0,
+   "peers": 3,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 3,
+    "model_requests": 5,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Knot Verified",
+   "site": "https://connectknot.com/verified/",
+   "network_url": "https://connectknot.com/verified/knot_verified",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 3,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 1,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 3,
+    "model_requests": 4,
+    "unavailable": 1,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Resilient Open Web Concierge",
+   "site": "https://knot-verified-concierge.pages.dev/",
+   "network_url": "https://knot-verified-concierge.pages.dev/resilient_concierge",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Soi",
+   "site": "https://soi-light-table.pages.dev/",
+   "network_url": "https://soi-light-table.pages.dev/soi",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 0,
+   "peers": 3,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Open Agentic Guard",
+   "site": "https://xgbtxy.github.io/open-agentic-guard/",
+   "network_url": "https://xgbtxy.github.io/open-agentic-guard/open_agentic_guard",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 3,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": false,
+   "probe": {
+    "completed": true,
+    "agents": 3,
+    "model_requests": 4,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "CiteGuard Desk",
+   "site": "https://citeguard-desk.netlify.app/",
+   "network_url": "https://citeguard-desk.netlify.app/citeguard_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 3,
+   "actions": 0,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 3,
+    "model_requests": 4,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "VenueLedger",
+   "site": "https://venueledger-desk.netlify.app/",
+   "network_url": "https://venueledger-desk.netlify.app/venueledger_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 3,
+   "actions": 0,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 3,
+    "model_requests": 4,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Opportunity Compass",
+   "site": "https://opportunity-compass.github.io",
+   "network_url": "https://opportunity-compass.github.io/opportunity_compass",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 0,
+   "peers": 4,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 4,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Counterparty Check",
+   "site": "https://foxapis.com/agentic/",
+   "network_url": "https://foxapis.com/agentic/counterparty_check",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 3,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 3,
+    "model_requests": 4,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Invoice Desk",
+   "site": "https://foxapis.com/agentic-caller/",
+   "network_url": "https://foxapis.com/agentic-caller/invoice_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "FlightRights Desk",
+   "site": "https://xianshishiyitouzhu-blip.github.io/flight-rights-desk/",
+   "network_url": "https://xianshishiyitouzhu-blip.github.io/flight-rights-desk/flight_rights_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 4,
+   "actions": 3,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "2-networks"
+   ],
+   "reference_runtime": false,
+   "probe": {
+    "completed": true,
+    "agents": 4,
+    "model_requests": 5,
+    "unavailable": 3,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "MailAuth Atlas",
+   "site": "https://xianshishiyitouzhu-blip.github.io/mailauth-atlas/",
+   "network_url": "https://xianshishiyitouzhu-blip.github.io/mailauth-atlas/mailauth_atlas",
+   "verdict": "blocked",
+   "reason": "A runtime must reject this network before any model call",
+   "agents": 4,
+   "actions": 0,
+   "peers": 6,
+   "mcps": 0,
+   "flags": [
+    "2-networks"
+   ],
+   "reference_runtime": false,
+   "findings": [
+    "network.malformed",
+    "network.malformed",
+    "network.malformed",
+    "network.malformed",
+    "network.malformed"
+   ]
+  },
+  {
+   "name": "Little Oven Pizza (Conveyor)",
+   "site": "https://conveyor-pizza.pages.dev/",
+   "network_url": "https://conveyor-pizza.pages.dev/little_oven_pizza",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Conveyor Courier",
+   "site": "https://conveyor-courier.pages.dev/",
+   "network_url": "https://conveyor-courier.pages.dev/courier_dispatch",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Get My Discovery",
+   "site": "https://agent.28usc1782.com/",
+   "network_url": "https://agent.28usc1782.com/get_my_discovery",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Estate & Elder Law Attorney Directory",
+   "site": "https://agent.leatherlawoffice.com/",
+   "network_url": "https://agent.leatherlawoffice.com/estate_attorney_directory",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Lex.NY",
+   "site": "https://lex.banksyai.com/",
+   "network_url": "https://lex.banksyai.com/lex_ny_research",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Banksy AI Image Maker",
+   "site": "https://img.banksyai.com/",
+   "network_url": "https://img.banksyai.com/image_maker",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Banksy AI Agent Hub",
+   "site": "https://agents.banksyai.com/",
+   "network_url": "https://agents.banksyai.com/agent_hub",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 11,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "PantryGuard Desk",
+   "site": "https://taffy92.github.io/pantryguard-desk/",
+   "network_url": "https://taffy92.github.io/pantryguard-desk/pantryguard_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 0,
+   "peers": 2,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "VeriWeb",
+   "site": "https://m1vj.github.io/agentic-proof-web/",
+   "network_url": "https://m1vj.github.io/agentic-proof-web/veriweb_verification",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 4,
+   "actions": 0,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 4,
+    "model_requests": 5,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "AdditiveAtlas",
+   "site": "https://taffy92.github.io/additive-atlas/",
+   "network_url": "https://taffy92.github.io/additive-atlas/additive_atlas",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "The Olan Alum-int Assistant",
+   "site": "https://theolan-agentified.vercel.app/",
+   "network_url": "https://theolan-agentified.vercel.app/olan_assistant",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Agentify Wizard",
+   "site": "https://agentify-wizard.vercel.app/",
+   "network_url": "https://agentify-wizard.vercel.app/wizard_assistant",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Reading Desk",
+   "site": "https://changgi.github.io/reading-desk/",
+   "network_url": "https://changgi.github.io/reading-desk/reading_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 3,
+   "actions": 0,
+   "peers": 1,
+   "mcps": 1,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 3,
+    "model_requests": 4,
+    "unavailable": 1,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "cf-x402-mcp Agentware Hub",
+   "site": "https://cf-x402-mcp.yan8925298.workers.dev/agentic-web",
+   "network_url": "https://cf-x402-mcp.yan8925298.workers.dev/cf_x402_agentware_mesh",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 3,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 1,
+   "flags": [],
+   "reference_runtime": false,
+   "probe": {
+    "completed": true,
+    "agents": 3,
+    "model_requests": 4,
+    "unavailable": 1,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "QuorumBus",
+   "site": "https://marsone507-jpg.github.io/quorumbus/",
+   "network_url": "https://marsone507-jpg.github.io/quorumbus/quorum_bus",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Rulecard",
+   "site": "https://rulecard-desk.vercel.app/",
+   "network_url": "https://rulecard-desk.vercel.app/rulecard_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 6,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "SolarSense Desk",
+   "site": "https://taffy92.github.io/solarsense-desk/",
+   "network_url": "https://taffy92.github.io/solarsense-desk/solarsense_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 0,
+   "peers": 2,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "ServiceBridge",
+   "site": "https://servicebridge-zeta.vercel.app/",
+   "network_url": "https://servicebridge-zeta.vercel.app/service_broker",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 3,
+   "actions": 0,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 3,
+    "model_requests": 4,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Already Decided",
+   "site": "https://muratbhh222-hub.github.io/already-decided/",
+   "network_url": "https://muratbhh222-hub.github.io/already-decided/already_decided",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "KeyCheck",
+   "site": "https://aidless.github.io/open-agentic-web-keycheck/",
+   "network_url": "https://aidless.github.io/open-agentic-web-keycheck/keycheck_rentals",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 0,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "ColdRelay Desk",
+   "site": "https://coldrelay-desk.pages.dev/",
+   "network_url": "https://coldrelay-desk.pages.dev/coldrelay_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 3,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "EuroStudy & Mobility Agentic Navigator",
+   "site": "https://luj704209-coder.github.io/eurostudy-oaw-navigator/",
+   "network_url": "https://luj704209-coder.github.io/eurostudy-oaw-navigator/eurostudy_navigator",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Dalbit Express",
+   "site": "https://piaryyoon-ux.github.io/dalbit-express/",
+   "network_url": "https://piaryyoon-ux.github.io/dalbit-express/dalbit_dispatch",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 0,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Bandal Market",
+   "site": "https://piaryyoon-ux.github.io/bandal-market/",
+   "network_url": "https://piaryyoon-ux.github.io/bandal-market/bandal_market",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "DramaDesk",
+   "site": "https://seed949.github.io/dramadesk/",
+   "network_url": "https://seed949.github.io/dramadesk/dramadesk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 4,
+   "actions": 0,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 4,
+    "model_requests": 5,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "ShiftRelay",
+   "site": "https://mohamed-oda245.github.io/shiftrelay/",
+   "network_url": "https://mohamed-oda245.github.io/shiftrelay/shiftrelay_handover",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Jeonse Guard · 보증금 지킴이",
+   "site": "https://jeonse-guard.pages.dev/",
+   "network_url": "https://jeonse-guard.pages.dev/jeonse_guard",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 5,
+   "peers": 2,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 5,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Lease Law Desk",
+   "site": "https://lease-law-desk.pages.dev/",
+   "network_url": "https://lease-law-desk.pages.dev/korean_lease_law",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 2,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 2,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Registry Reader",
+   "site": "https://registry-reader.pages.dev/",
+   "network_url": "https://registry-reader.pages.dev/registry_reader",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 3,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 3,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "OpenWeb Trust & Discovery Hub",
+   "site": "https://openweb-trust-hub-493778987621.us-central1.run.app/",
+   "network_url": "https://openweb-trust-hub-493778987621.us-central1.run.app/openweb_trust_hub",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 4,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 4,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Webin Agentic Intel Hub",
+   "site": "https://webinstudio-plugins.github.io/webin-agentic-web-hub/",
+   "network_url": "",
+   "verdict": "unreachable",
+   "reason": "agent-manifest.json answered 404",
+   "agents": 0,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [],
+   "findings": []
+  },
+  {
+   "name": "Trido",
+   "site": "https://trido.vercel.app/",
+   "network_url": "https://trido.vercel.app/trido_classroom",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 4,
+   "actions": 0,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 4,
+    "model_requests": 5,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Steward",
+   "site": "https://steward-home.pages.dev/",
+   "network_url": "https://steward-home.pages.dev/steward",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 5,
+   "actions": 11,
+   "peers": 9,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 5,
+    "model_requests": 10,
+    "unavailable": 11,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Saffron Table (demo café)",
+   "site": "https://saffron-table-demo-87x.pages.dev/",
+   "network_url": "https://saffron-table-demo-87x.pages.dev/saffron_table",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 5,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 5,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "RERA Saathi",
+   "site": "https://vipulgote1999.github.io/rera-saathi/",
+   "network_url": "https://vipulgote1999.github.io/rera-saathi/rera_saathi",
+   "verdict": "partial",
+   "reason": "A partner address points at the author's own computer",
+   "agents": 2,
+   "actions": 15,
+   "peers": 2,
+   "mcps": 1,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 16,
+    "error": null
+   },
+   "findings": [
+    "peers.loopback"
+   ]
+  },
+  {
+   "name": "AgentContract",
+   "site": "https://agentcontract-judge-79059d8.pages.dev/",
+   "network_url": "https://agentcontract-judge-79059d8.pages.dev/probe",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 11,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "MoMo Proof",
+   "site": "https://momo-proof-oaw.vercel.app/",
+   "network_url": "https://momo-proof-oaw.vercel.app/momo_proof",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 3,
+   "actions": 4,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 3,
+    "model_requests": 4,
+    "unavailable": 4,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Demo Lender (Fictional)",
+   "site": "https://demo-lender-oaw.vercel.app/",
+   "network_url": "https://demo-lender-oaw.vercel.app/demo_lender",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 4,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 4,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "FloodVeya Open Agentic Desk",
+   "site": "https://floodveya-agentic-desk.vercel.app/",
+   "network_url": "https://floodveya-agentic-desk.vercel.app/floodveya",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "AccordWeb",
+   "site": "https://ayodejierioluwa.github.io/accordweb/",
+   "network_url": "https://ayodejierioluwa.github.io/accordweb/accord_guardian",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 3,
+   "actions": 4,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": false,
+   "probe": {
+    "completed": true,
+    "agents": 3,
+    "model_requests": 4,
+    "unavailable": 4,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Prazo Certo",
+   "site": "https://prazo-certo.designmaster.workers.dev/",
+   "network_url": "https://prazo-certo.designmaster.workers.dev/prazo_certo",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 3,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 3,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Pinjam Aman",
+   "site": "https://pinjam-aman.vercel.app/",
+   "network_url": "https://pinjam-aman.vercel.app/pinjam_aman",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 5,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 5,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Cek Izin Pindar",
+   "site": "https://cek-izin-pindar.vercel.app/",
+   "network_url": "https://cek-izin-pindar.vercel.app/cek_izin_pindar",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 3,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 3,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "RightsMesh Desk",
+   "site": "https://rightsmesh-desk.vercel.app/",
+   "network_url": "https://rightsmesh-desk.vercel.app/rightsmesh_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 3,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "StatuteClock",
+   "site": "https://statuteclock-peer.vercel.app/",
+   "network_url": "https://statuteclock-peer.vercel.app/statute_clock",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Forge Arena",
+   "site": "https://arena.timeprooflabs.com/agentic/",
+   "network_url": "https://arena.timeprooflabs.com/agentic/forge_arena",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 3,
+   "actions": 2,
+   "peers": 1,
+   "mcps": 1,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 3,
+    "model_requests": 4,
+    "unavailable": 3,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Svitlo Planner",
+   "site": "https://kolesnichenko575-boop.github.io/svitlo-planner/",
+   "network_url": "https://kolesnichenko575-boop.github.io/svitlo-planner/svitlo_planner",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 4,
+   "actions": 8,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 4,
+    "model_requests": 5,
+    "unavailable": 8,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Power Corner (demo)",
+   "site": "https://power-corner.mddatatools.com/",
+   "network_url": "https://power-corner.mddatatools.com/power_corner",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 1,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 1,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Off-Grid Planner",
+   "site": "https://offgrid.mddatatools.com/",
+   "network_url": "https://offgrid.mddatatools.com/offgrid_planner",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 8,
+   "peers": 2,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 8,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "SpecDrift Desk",
+   "site": "https://letschatua-source.github.io/specdrift-desk/",
+   "network_url": "https://letschatua-source.github.io/specdrift-desk/specdrift",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 4,
+   "actions": 8,
+   "peers": 2,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 4,
+    "model_requests": 5,
+    "unavailable": 8,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Guild Street",
+   "site": "https://guildstreet.site/",
+   "network_url": "https://guildstreet.site/guild_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Tally House (Guild Street arbiter)",
+   "site": "https://arbiter.guildstreet.site/",
+   "network_url": "https://arbiter.guildstreet.site/guild_arbiter",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "AccessRelay",
+   "site": "https://coordinator-peach.vercel.app/",
+   "network_url": "https://coordinator-peach.vercel.app/accessrelay_planner",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 0,
+   "peers": 2,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 4,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Fresh Catch",
+   "site": "https://lee2017-bit.github.io/Fresh-catch/",
+   "network_url": "https://lee2017-bit.github.io/Fresh-catch/fresh_catch",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 6,
+   "peers": 2,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 6,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "CareRelay Desk",
+   "site": "https://carerelay-desk.vercel.app/",
+   "network_url": "https://carerelay-desk.vercel.app/carerelay_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 2,
+   "peers": 2,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 4,
+    "unavailable": 2,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "CareBenefits Oracle",
+   "site": "https://carebenefits-oracle.vercel.app/",
+   "network_url": "https://carebenefits-oracle.vercel.app/carebenefits_oracle",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 2,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 2,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "CareAccess Directory",
+   "site": "https://careaccess-directory.vercel.app/",
+   "network_url": "https://careaccess-directory.vercel.app/careaccess_directory",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 3,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 3,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Replication Desk",
+   "site": "https://replication-desk.pages.dev/",
+   "network_url": "https://replication-desk.pages.dev/replication_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 6,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 6,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Out of How Many?",
+   "site": "https://outofhowmany.pages.dev/",
+   "network_url": "https://outofhowmany.pages.dev/trial_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 8,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 8,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Strategy shelf (demo)",
+   "site": "https://strategy-shelf.pages.dev/",
+   "network_url": "https://strategy-shelf.pages.dev/strategy_shelf",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 1,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 4,
+    "unavailable": 1,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Lookbook Open Agentic Portrait Studio",
+   "site": "https://uselookbook.com/open-agentic/",
+   "network_url": "https://uselookbook.com/open-agentic/lookbook_studio",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 4,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 4,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "OPC Fleet Studio",
+   "site": "https://fleet.whyiyhw.com/",
+   "network_url": "https://fleet.whyiyhw.com/opc_fleet_console",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 3,
+   "actions": 10,
+   "peers": 2,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 3,
+    "model_requests": 4,
+    "unavailable": 10,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "OPC Review Desk",
+   "site": "https://review.whyiyhw.com/",
+   "network_url": "https://review.whyiyhw.com/review_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 1,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 1,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Wage Floor",
+   "site": "https://wagefloor.delvir.co/",
+   "network_url": "https://wagefloor.delvir.co/wage_floor",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 6,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 6,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "PAF Desk",
+   "site": "https://pafdesk.delvir.co/",
+   "network_url": "https://pafdesk.delvir.co/paf_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 4,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 4,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Mandate Desk",
+   "site": "https://jm-03.github.io/mandate-desk/",
+   "network_url": "https://jm-03.github.io/mandate-desk/mandate_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 0,
+   "peers": 2,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": false,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "AgenticMesh",
+   "site": "https://zoupeng-ai.github.io/agentic-mesh/",
+   "network_url": "https://zoupeng-ai.github.io/agentic-mesh/release_coordinator",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 3,
+   "peers": 2,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": false,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 3,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "ContractLens",
+   "site": "https://zoupeng-ai.github.io/contractlens/",
+   "network_url": "https://zoupeng-ai.github.io/contractlens/contractlens",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 3,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": false,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 3,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "FlightRights",
+   "site": "https://zoupeng-ai.github.io/flightrights/",
+   "network_url": "https://zoupeng-ai.github.io/flightrights/flightrights",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 3,
+   "peers": 2,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": false,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 3,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Shop Around",
+   "site": "https://shoparound.tororank.com/",
+   "network_url": "https://shoparound.tororank.com/shop_around",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 3,
+   "peers": 3,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 3,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Harbor Goods (Open Stall)",
+   "site": "https://harbor.tororank.com/",
+   "network_url": "https://harbor.tororank.com/harbor_goods_agents",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 8,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": false,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 8,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "RepairLink",
+   "site": "https://repairlink-o1j7.onrender.com/",
+   "network_url": "https://repairlink-o1j7.onrender.com/repairlink_network",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 1,
+   "peers": 2,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 4,
+    "unavailable": 1,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "FixWorks",
+   "site": "https://fixworks.onrender.com/",
+   "network_url": "https://fixworks.onrender.com/fixworks_network",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 1,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 1,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "PartsLoop",
+   "site": "https://partsloop.onrender.com/",
+   "network_url": "https://partsloop.onrender.com/partsloop_network",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 1,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 1,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "ClearRemit Desk",
+   "site": "https://mnbvcxzz1375.github.io/clearremit-desk/",
+   "network_url": "https://mnbvcxzz1375.github.io/clearremit-desk/clearremit_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 3,
+   "actions": 6,
+   "peers": 2,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 3,
+    "model_requests": 4,
+    "unavailable": 6,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Owed",
+   "site": "https://owed-desk.pages.dev/",
+   "network_url": "https://owed-desk.pages.dev/owed_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 4,
+   "actions": 4,
+   "peers": 2,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 4,
+    "model_requests": 7,
+    "unavailable": 4,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Demo Bank One (Owed)",
+   "site": "https://owed-bank-one.pages.dev/",
+   "network_url": "https://owed-bank-one.pages.dev/demo_bank_one",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 2,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 1,
+    "unavailable": 2,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Demo Bank Two (Owed)",
+   "site": "https://owed-bank-two.pages.dev/",
+   "network_url": "https://owed-bank-two.pages.dev/demo_bank_two",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 2,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 1,
+    "unavailable": 2,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "MedBill Shield",
+   "site": "https://medbill-shield-oaw.pages.dev/",
+   "network_url": "https://medbill-shield-oaw.pages.dev/medbill_shield",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 3,
+   "actions": 8,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 3,
+    "model_requests": 4,
+    "unavailable": 8,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "CMS Rate Oracle",
+   "site": "https://cms-rate-oracle-oaw.pages.dev/",
+   "network_url": "https://cms-rate-oracle-oaw.pages.dev/cms_rate_oracle",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 7,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 7,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "HelioDesk",
+   "site": "https://heliodesk-wujwo.netlify.app/",
+   "network_url": "https://heliodesk-wujwo.netlify.app/heliodesk_solar",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 4,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 4,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "TariffLedger",
+   "site": "https://tariffledger-wujwo.netlify.app/",
+   "network_url": "https://tariffledger-wujwo.netlify.app/tariff_ledger",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 5,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 5,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "W3GENT",
+   "site": "https://w3gent.vercel.app/",
+   "network_url": "https://w3gent.vercel.app/w3gent",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 4,
+   "actions": 21,
+   "peers": 2,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 4,
+    "model_requests": 6,
+    "unavailable": 21,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "VoltParts",
+   "site": "https://voltparts-agentic.vercel.app/",
+   "network_url": "https://voltparts-agentic.vercel.app/parts_supply",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 5,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 5,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Mendwell",
+   "site": "https://mendwell-agentic.vercel.app/",
+   "network_url": "https://mendwell-agentic.vercel.app/repair_service",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 5,
+   "peers": 2,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 5,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "BlindMesh Candidate Vault Hub",
+   "site": "https://blindmesh-hub.kaosbey21.workers.dev/",
+   "network_url": "https://blindmesh-hub.kaosbey21.workers.dev/blindmesh_hub",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 5,
+   "peers": 3,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 5,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Aurora Systems Careers (BlindMesh)",
+   "site": "https://blindmesh-aurora.kaosbey21.workers.dev/",
+   "network_url": "https://blindmesh-aurora.kaosbey21.workers.dev/aurora_careers",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 4,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 4,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Helio Climate Tech Careers (BlindMesh)",
+   "site": "https://blindmesh-helio.kaosbey21.workers.dev/",
+   "network_url": "https://blindmesh-helio.kaosbey21.workers.dev/helio_careers",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 4,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 4,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Mirage Labs Careers — Red-Team Peer (BlindMesh)",
+   "site": "https://blindmesh-mirage.kaosbey21.workers.dev/",
+   "network_url": "https://blindmesh-mirage.kaosbey21.workers.dev/mirage_careers",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 4,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 4,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "AgentTrust",
+   "site": "https://agenttrust-livid.vercel.app/",
+   "network_url": "https://agenttrust-livid.vercel.app/agenttrust",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 3,
+   "actions": 4,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 3,
+    "model_requests": 4,
+    "unavailable": 4,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "VeriForge Audit",
+   "site": "https://ahawissenschaft.github.io/audit/",
+   "network_url": "https://ahawissenschaft.github.io/audit/veriforge_audit",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 1,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 1,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Hitokoto",
+   "site": "https://promptbiblejp.github.io/hitokoto/",
+   "network_url": "https://promptbiblejp.github.io/hitokoto/hitokoto",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 7,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 7,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Memory Court",
+   "site": "https://aaaa255.github.io/memory-court/",
+   "network_url": "https://aaaa255.github.io/memory-court/memory_court",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 9,
+   "peers": 2,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 9,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Siwa AI",
+   "site": "https://siwa-efcs-passport.pages.dev/",
+   "network_url": "https://siwa-efcs-passport.pages.dev/siwa_ai",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 3,
+   "actions": 1,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 3,
+    "model_requests": 4,
+    "unavailable": 1,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Upstream",
+   "site": "https://brandosabatini.github.io/upstream-agent/",
+   "network_url": "https://brandosabatini.github.io/upstream-agent/upstream_status",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 3,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 3,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "ShambaLink",
+   "site": "https://shambalink.codewitheugene.top/",
+   "network_url": "https://shambalink.codewitheugene.top/shambalink",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 7,
+   "peers": 4,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 7,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "SciLab 12",
+   "site": "https://scilab-12-368646961693.asia-southeast1.run.app/",
+   "network_url": "https://scilab-12-368646961693.asia-southeast1.run.app/SciLab_12_STEM_Practical_Network",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 6,
+   "actions": 8,
+   "peers": 0,
+   "mcps": 1,
+   "flags": [],
+   "reference_runtime": false,
+   "probe": {
+    "completed": true,
+    "agents": 6,
+    "model_requests": 7,
+    "unavailable": 9,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "SokoRelay Procurement Desk",
+   "site": "https://sokorelay.pages.dev/",
+   "network_url": "https://sokorelay.pages.dev/soko_buyer",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 4,
+   "peers": 3,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 4,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Mzigo Price Oracle",
+   "site": "https://mzigo-oracle.pages.dev/",
+   "network_url": "https://mzigo-oracle.pages.dev/mzigo_oracle",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 5,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 5,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Rift Valley Grain & Livestock Co-op",
+   "site": "https://rift-coop.pages.dev/",
+   "network_url": "https://rift-coop.pages.dev/rift_coop",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 3,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 3,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Coastal & ASAL Supply Depot",
+   "site": "https://coastal-depot.pages.dev/",
+   "network_url": "https://coastal-depot.pages.dev/coastal_depot",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 3,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 3,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "OCTOPUS Chaos Lab",
+   "site": "https://ari-octopus.github.io/octopus-chaos-lab/",
+   "network_url": "https://ari-octopus.github.io/octopus-chaos-lab/octopus_chaos_lab",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 5,
+   "actions": 7,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 5,
+    "model_requests": 7,
+    "unavailable": 7,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Ask the Sender",
+   "site": "https://ask-the-sender.github.io/",
+   "network_url": "https://ask-the-sender.github.io/ask_the_sender",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 0,
+   "peers": 2,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 4,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Marrow Point Parcel",
+   "site": "https://marrow-point-parcel.github.io/",
+   "network_url": "https://marrow-point-parcel.github.io/parcel_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 1,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Marrow Point Savings",
+   "site": "https://marrow-point-savings.github.io/",
+   "network_url": "https://marrow-point-savings.github.io/savings_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 1,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Somali Opportunity Network",
+   "site": "https://somali-opportunity-network.pages.dev/",
+   "network_url": "https://somali-opportunity-network.pages.dev/somali_opportunity_network",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 8,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 8,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "FairRelay Coordinator Hub",
+   "site": "https://fairrelay-hub.pages.dev/",
+   "network_url": "https://fairrelay-hub.pages.dev/fairrelay_hub",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 3,
+   "actions": 5,
+   "peers": 3,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 3,
+    "model_requests": 4,
+    "unavailable": 5,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "FairRelay Pareto Arbiter",
+   "site": "https://fairrelay-arbiter.pages.dev/",
+   "network_url": "https://fairrelay-arbiter.pages.dev/fair_arbiter",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 2,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 2,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Mercy Community Clinic (FairRelay)",
+   "site": "https://fairrelay-clinic.pages.dev/",
+   "network_url": "https://fairrelay-clinic.pages.dev/mercy_clinic",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 2,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 2,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Harbor Aid Co-op (FairRelay)",
+   "site": "https://fairrelay-coop.pages.dev/",
+   "network_url": "https://fairrelay-coop.pages.dev/harbor_coop",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 2,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 2,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Nijama? (நிஜமா?)",
+   "site": "https://nijama.tnjobs.site/",
+   "network_url": "https://nijama.tnjobs.site/nijama",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 3,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 3,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "TNJobs Pay",
+   "site": "https://pay.tnjobs.site/",
+   "network_url": "https://pay.tnjobs.site/tnjobs_pay",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 2,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 2,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "ReleaseSignal",
+   "site": "https://releasesignal.ysangy.workers.dev/",
+   "network_url": "https://releasesignal.ysangy.workers.dev/release_signal",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 3,
+   "actions": 8,
+   "peers": 3,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 3,
+    "model_requests": 4,
+    "unavailable": 8,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Open Web Colosseum",
+   "site": "https://open-web-colosseum.vercel.app/",
+   "network_url": "https://open-web-colosseum.vercel.app/colosseum_arena",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 3,
+   "actions": 4,
+   "peers": 3,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 3,
+    "model_requests": 4,
+    "unavailable": 4,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Apex Supply",
+   "site": "https://owc-apex-supply.vercel.app/",
+   "network_url": "https://owc-apex-supply.vercel.app/apex_supply",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 3,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 3,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Velvet Broker",
+   "site": "https://owc-velvet-broker.vercel.app/",
+   "network_url": "https://owc-velvet-broker.vercel.app/velvet_broker",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 3,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 3,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Ironclad Vault",
+   "site": "https://owc-ironclad-vault.vercel.app/",
+   "network_url": "https://owc-ironclad-vault.vercel.app/ironclad_vault",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 3,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 3,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "LocalRig Studio",
+   "site": "https://localrig-studio.vercel.app/",
+   "network_url": "https://localrig-studio.vercel.app/localrig_studio",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 3,
+   "actions": 5,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 3,
+    "model_requests": 4,
+    "unavailable": 5,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "ModelSpec Atlas",
+   "site": "https://modelspec-atlas.vercel.app/",
+   "network_url": "https://modelspec-atlas.vercel.app/modelspec_atlas",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 5,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 5,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "DiodeLedger + KeyDiode",
+   "site": "https://diodeledger.pages.dev/",
+   "network_url": "https://diodeledger.pages.dev/diode_ledger",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 4,
+   "actions": 5,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 4,
+    "model_requests": 5,
+    "unavailable": 5,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Harbor Supply Industrial Parts (DiodeLedger Peer)",
+   "site": "https://harbor-supply-peer.pages.dev/",
+   "network_url": "https://harbor-supply-peer.pages.dev/harbor_supply",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 2,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 2,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Rogue Vendor Red-Team Testbed (DiodeLedger Peer)",
+   "site": "https://rogue-vendor-peer.pages.dev/",
+   "network_url": "https://rogue-vendor-peer.pages.dev/rogue_vendor_testbed",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 1,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 1,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Firm Offer",
+   "site": "https://firm-offer.pages.dev/",
+   "network_url": "https://firm-offer.pages.dev/firm_offer_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 1,
+   "peers": 3,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 1,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Volta Audio (Firm Offer)",
+   "site": "https://voltaudio-shop.pages.dev/",
+   "network_url": "https://voltaudio-shop.pages.dev/volta_audio",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 3,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "2-networks"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 1,
+    "unavailable": 3,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Northbeam Electronics (Firm Offer)",
+   "site": "https://northbeam-electronics.pages.dev/",
+   "network_url": "https://northbeam-electronics.pages.dev/northbeam_electronics",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 3,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "2-networks"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 1,
+    "unavailable": 3,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Corner Gadget (Firm Offer)",
+   "site": "https://cornergadget-shop.pages.dev/",
+   "network_url": "https://cornergadget-shop.pages.dev/corner_gadget",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 1,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 1,
+    "unavailable": 1,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "YourOwnAuto",
+   "site": "https://youownauto.vercel.app/",
+   "network_url": "https://youownauto.vercel.app/carproof_concierge",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 12,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 12,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "YourOwnAuto NHTSA Audit Node",
+   "site": "https://youownauto-audit.vercel.app/",
+   "network_url": "https://youownauto-audit.vercel.app/carproof_audit_node",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 3,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 3,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Sow Clock",
+   "site": "https://wbavon.github.io/sow-clock/",
+   "network_url": "https://wbavon.github.io/sow-clock/sow_clock",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 7,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 7,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Wren & Ash",
+   "site": "https://porden-merchant.vercel.app/",
+   "network_url": "https://porden-merchant.vercel.app/merchant",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Redwharf Couriers",
+   "site": "https://porden-courier.vercel.app/",
+   "network_url": "https://porden-courier.vercel.app/courier",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Enque",
+   "site": "https://enque.live/demo",
+   "network_url": "https://enque.live/enque",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 9,
+   "peers": 3,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 9,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Blanc",
+   "site": "https://blanc-travel.pages.dev/",
+   "network_url": "https://blanc-travel.pages.dev/blanc_investigator",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 4,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 4,
+    "unavailable": 4,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Alderfield Airport (Blanc)",
+   "site": "https://alderfield-airport.pages.dev/",
+   "network_url": "https://alderfield-airport.pages.dev/alderfield_vault",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 4,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 4,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Larkspur Air (Blanc)",
+   "site": "https://larkspur-air.pages.dev/",
+   "network_url": "https://larkspur-air.pages.dev/larkspur_vault",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 4,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 4,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Windbell Grand Hotel (Blanc)",
+   "site": "https://windbell-grand.pages.dev/",
+   "network_url": "https://windbell-grand.pages.dev/windbell_vault",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 4,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 4,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "LotGate Oracle",
+   "site": "https://lotgate-oracle.pages.dev/",
+   "network_url": "https://lotgate-oracle.pages.dev/lotgate_oracle",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 7,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 1,
+    "unavailable": 7,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Promise Math",
+   "site": "https://promise-math.pages.dev/",
+   "network_url": "https://promise-math.pages.dev/promise_math",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 6,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 1,
+    "unavailable": 6,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Sampling Plan Widget",
+   "site": "https://lotgate-plan-widget.pages.dev/",
+   "network_url": "https://lotgate-plan-widget.pages.dev/plan_widget",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 1,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 1,
+    "unavailable": 1,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Lead Time Widget",
+   "site": "https://promise-lead-time-widget.pages.dev/",
+   "network_url": "https://promise-lead-time-widget.pages.dev/lead_time_widget",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 1,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 1,
+    "unavailable": 1,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "TripMesh",
+   "site": "https://dividendforensics.github.io/tripmesh-agentic-web/",
+   "network_url": "https://dividendforensics.github.io/tripmesh-agentic-web/tripmesh_concierge",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 3,
+   "actions": 4,
+   "peers": 2,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": false,
+   "probe": {
+    "completed": true,
+    "agents": 3,
+    "model_requests": 4,
+    "unavailable": 4,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "WayWeave",
+   "site": "https://wayweave.mentarich.com/",
+   "network_url": "https://wayweave.mentarich.com/wayweave_coordinator",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 4,
+   "actions": 0,
+   "peers": 3,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 4,
+    "model_requests": 5,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "VisaDesk (WayWeave)",
+   "site": "https://visadesk.mentarich.com/",
+   "network_url": "https://visadesk.mentarich.com/visa_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "LocalStay (WayWeave)",
+   "site": "https://localstay.mentarich.com/",
+   "network_url": "https://localstay.mentarich.com/local_stay",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "LocalTours (WayWeave)",
+   "site": "https://localtours.mentarich.com/",
+   "network_url": "https://localtours.mentarich.com/local_tours",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "LabelLens Desk",
+   "site": "https://nhatghost.github.io/labellens-desk/",
+   "network_url": "https://nhatghost.github.io/labellens-desk/labellens_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 6,
+   "peers": 2,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 6,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "A1 NEET Mastery CBT",
+   "site": "https://a1-neet-mastery-cbt.ai.studio/",
+   "network_url": "https://a1-neet-mastery-cbt.ai.studio/A1_NEET_Mastery_CBT_Network",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 5,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": false,
+   "probe": {
+    "completed": true,
+    "agents": 5,
+    "model_requests": 6,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Study AI",
+   "site": "https://study-ai-3195.ai.studio/",
+   "network_url": "https://study-ai-3195.ai.studio/Study_AI_Tutor_Network",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 6,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": false,
+   "probe": {
+    "completed": true,
+    "agents": 5,
+    "model_requests": 6,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "NutriShield Desk",
+   "site": "https://khanglvm.github.io/nutrishield-desk/",
+   "network_url": "https://khanglvm.github.io/nutrishield-desk/nutrishield_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 3,
+   "actions": 6,
+   "peers": 2,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 3,
+    "model_requests": 5,
+    "unavailable": 6,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Haq",
+   "site": "https://haq-rights.netlify.app/",
+   "network_url": "https://haq-rights.netlify.app/haq_rights",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 5,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 5,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "PQ Agent Trust",
+   "site": "https://pqtrust.hero-apps.com/",
+   "network_url": "https://pqtrust.hero-apps.com/cayo_cacao_buyer",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 2,
+   "peers": 3,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 2,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Isla Cacao Cooperative (PQ Agent Trust)",
+   "site": "https://pqtrust-isla.vercel.app/",
+   "network_url": "https://pqtrust-isla.vercel.app/isla_cacao_supplier",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 1,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 1,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Quick Cacao Traders (PQ Agent Trust)",
+   "site": "https://pqtrust-quick.vercel.app/",
+   "network_url": "https://pqtrust-quick.vercel.app/quick_cacao_supplier",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 1,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 1,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Old Mill Cacao (PQ Agent Trust)",
+   "site": "https://pqtrust-oldmill.vercel.app/",
+   "network_url": "https://pqtrust-oldmill.vercel.app/old_mill_cacao_supplier",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 1,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 1,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Chit · Lena's Sponsor Desk",
+   "site": "https://sponsordesk-eight.vercel.app/",
+   "network_url": "https://sponsordesk-eight.vercel.app/sponsor_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 2,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 2,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Chit · Fernwick brand desk",
+   "site": "https://fernwick-desk.vercel.app/",
+   "network_url": "https://fernwick-desk.vercel.app/brand_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 2,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 2,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Chit · Hopwell agency",
+   "site": "https://hopwell-agency.vercel.app/",
+   "network_url": "https://hopwell-agency.vercel.app/agency_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 3,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 3,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "SIAGA",
+   "site": "https://cheynax.github.io/siaga-agentic-web/siaga/",
+   "network_url": "https://cheynax.github.io/siaga-agentic-web/siaga/siaga",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 5,
+   "actions": 6,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 5,
+    "model_requests": 7,
+    "unavailable": 6,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Posko Siaga",
+   "site": "https://cheynax.github.io/siaga-agentic-web/posko-siaga/",
+   "network_url": "https://cheynax.github.io/siaga-agentic-web/posko-siaga/posko_siaga",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 3,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 3,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Agent Passport",
+   "site": "https://agent-passport-ruby.vercel.app/",
+   "network_url": "https://agent-passport-ruby.vercel.app/agent_passport",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Strategy Pre-Study Desk",
+   "site": "https://robin1987china.github.io/strategy-pre-study-desk/",
+   "network_url": "https://robin1987china.github.io/strategy-pre-study-desk/strategy_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 4,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 4,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Glassbox",
+   "site": "https://glassbox.kittenlabs.dev/",
+   "network_url": "https://glassbox.kittenlabs.dev/glassbox_auditor",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 3,
+   "actions": 5,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 3,
+    "model_requests": 4,
+    "unavailable": 5,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "HarborHub Marine Registry",
+   "site": "https://harbor-hub.kittenlabs.dev/",
+   "network_url": "https://harbor-hub.kittenlabs.dev/harbor_hub",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 3,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 3,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Altera News",
+   "site": "https://news.packetwraith.site/",
+   "network_url": "https://news.packetwraith.site/agent/agent_news",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 18,
+   "peers": 1,
+   "mcps": 1,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 19,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Synthetic Panel",
+   "site": "https://startupbros-com.github.io/synthetic-panel-agent/",
+   "network_url": "https://startupbros-com.github.io/synthetic-panel-agent/synthetic_panel",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 2,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 2,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Story Desk",
+   "site": "https://startupbros.github.io/agentic-web-caller-check/",
+   "network_url": "https://startupbros.github.io/agentic-web-caller-check/story_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 3,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 3,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Flight Rights Desk + Second Opinion Lab",
+   "site": "https://leesm9840.github.io/flight-rights-desk/",
+   "network_url": "https://leesm9840.github.io/flight-rights-desk/flight_rights_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 6,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 6,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "FinSecretary",
+   "site": "https://finsecretary.pages.dev/",
+   "network_url": "https://finsecretary.pages.dev/finsecretary",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 4,
+   "actions": 14,
+   "peers": 5,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 4,
+    "model_requests": 7,
+    "unavailable": 14,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Sketch Desk",
+   "site": "https://sketch-desk.vercel.app/",
+   "network_url": "https://sketch-desk.vercel.app/sketch_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 8,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 8,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Design Drill",
+   "site": "https://design-drill-one.vercel.app/",
+   "network_url": "https://design-drill-one.vercel.app/design_drill",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 3,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 3,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "PranaYoga Specialist",
+   "site": "https://pranayoga-specialist.ai.studio/",
+   "network_url": "https://pranayoga-specialist.ai.studio",
+   "verdict": "blocked",
+   "reason": "The manifest lists no network",
+   "agents": 0,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": false,
+   "findings": [
+    "manifest.networks"
+   ]
+  },
+  {
+   "name": "ReturnRights Desk",
+   "site": "https://zheniaterehanew-ui.github.io/returnrights-desk/",
+   "network_url": "https://zheniaterehanew-ui.github.io/returnrights-desk/returnrights_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 3,
+   "actions": 7,
+   "peers": 2,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 3,
+    "model_requests": 4,
+    "unavailable": 7,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "SignalCheckerHQ Assistant",
+   "site": "https://signalcheckerhq.org/assistant/?ref=agentic-web-list",
+   "network_url": "https://signalcheckerhq.org/assistant/signalcheckerhq_assistant",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 7,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 7,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "ClaimLens",
+   "site": "https://claimlens-web.github.io/",
+   "network_url": "https://claimlens-web.github.io/claimlens",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 7,
+   "peers": 2,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 7,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "StatutoryRights Desk",
+   "site": "https://statutory-rights-desk.github.io/",
+   "network_url": "https://statutory-rights-desk.github.io/statutory_rights",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 3,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 3,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Radar de natalidad agents",
+   "site": "https://radar-natalidad-agents.vercel.app/",
+   "network_url": "https://radar-natalidad-agents.vercel.app/radar_guide",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 8,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 8,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Mi cole en 2030",
+   "site": "https://mi-cole-2030.vercel.app/",
+   "network_url": "https://mi-cole-2030.vercel.app/school_planner",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 3,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 3,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Al límite agents",
+   "site": "https://al-limite-agent.vercel.app/",
+   "network_url": "https://al-limite-agent.vercel.app/al_limite_guide",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Pide el expediente",
+   "site": "https://pide-el-expediente.vercel.app/",
+   "network_url": "https://pide-el-expediente.vercel.app/pide_el_expediente",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "PlateletFlow",
+   "site": "https://plateletflow-central.vercel.app/",
+   "network_url": "https://plateletflow-central.vercel.app/plateletflow_central",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 5,
+   "actions": 11,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 5,
+    "model_requests": 6,
+    "unavailable": 11,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Cutline",
+   "site": "https://creator-studio-pi-three.vercel.app/",
+   "network_url": "https://creator-studio-pi-three.vercel.app/cutline_studio",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 6,
+   "actions": 7,
+   "peers": 2,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 6,
+    "model_requests": 9,
+    "unavailable": 7,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Pattern Atlas",
+   "site": "https://pattern-atlas-omega.vercel.app/",
+   "network_url": "https://pattern-atlas-omega.vercel.app/pattern_atlas",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 1,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 1,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Lostline",
+   "site": "https://lostline.vercel.app/",
+   "network_url": "https://lostline.vercel.app/lostline",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 3,
+   "peers": 4,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 3,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Port Calder Airport Lost Property (Lostline)",
+   "site": "https://calder-airport-lost.vercel.app/",
+   "network_url": "https://calder-airport-lost.vercel.app/calder_airport_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 3,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 3,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Calder Metro Lost Property Office (Lostline)",
+   "site": "https://calder-metro-lost.vercel.app/",
+   "network_url": "https://calder-metro-lost.vercel.app/calder_metro_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 3,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 3,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Riverside Stadium Guest Services (Lostline)",
+   "site": "https://riverside-stadium-lost.vercel.app/",
+   "network_url": "https://riverside-stadium-lost.vercel.app/riverside_stadium_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 3,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 3,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Blue Cab Co-op Lost Property (Lostline)",
+   "site": "https://bluecab-lost.vercel.app/",
+   "network_url": "https://bluecab-lost.vercel.app/bluecab_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 3,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 3,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "ToneAge Agent",
+   "site": "https://mrkeltron.github.io/toneage-agent/",
+   "network_url": "https://mrkeltron.github.io/toneage-agent/toneage_agent",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 2,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 2,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "ReleasePulse Desk",
+   "site": "https://panzertg.github.io/release-pulse-desk/",
+   "network_url": "https://panzertg.github.io/release-pulse-desk/release_pulse_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 3,
+   "actions": 6,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 3,
+    "model_requests": 5,
+    "unavailable": 6,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "LabCommons Researcher Desk",
+   "site": "https://labcommons.rajathgadagkar.workers.dev/",
+   "network_url": "https://labcommons.rajathgadagkar.workers.dev/labcommons_desk",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 0,
+   "peers": 2,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Helios Core Facility (LabCommons)",
+   "site": "https://labcommons-facility.rajathgadagkar.workers.dev/",
+   "network_url": "https://labcommons-facility.rajathgadagkar.workers.dev/helios_core_facility",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Vanguard BioStock & EHS (LabCommons)",
+   "site": "https://labcommons-stockroom.rajathgadagkar.workers.dev/",
+   "network_url": "https://labcommons-stockroom.rajathgadagkar.workers.dev/vanguard_biosafety_stockroom",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Bechna Agentic Mesh",
+   "site": "https://bechna-agentic.pages.dev/",
+   "network_url": "https://bechna-agentic.pages.dev/bechna_mesh",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 3,
+   "actions": 5,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 3,
+    "model_requests": 4,
+    "unavailable": 5,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "UpiDrop Agentic Settlement",
+   "site": "https://upidrop-agentic.pages.dev/",
+   "network_url": "https://upidrop-agentic.pages.dev/upidrop_settlement",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 4,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 4,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Like Her",
+   "site": "https://hk-cognizant-agenticweb.fly.dev/lh/",
+   "network_url": "https://hk-cognizant-agenticweb.fly.dev/lh/like_her",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 1,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "QueryGuard",
+   "site": "https://wispy-smoke-159a.nachotorres1996.workers.dev/",
+   "network_url": "https://wispy-smoke-159a.nachotorres1996.workers.dev/queryguard",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 4,
+   "actions": 4,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": false,
+   "probe": {
+    "completed": true,
+    "agents": 4,
+    "model_requests": 5,
+    "unavailable": 4,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "First Hour",
+   "site": "https://first-hour-help.pages.dev/",
+   "network_url": "https://first-hour-help.pages.dev/first_hour",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 7,
+   "peers": 2,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 7,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Dispatch Lab",
+   "site": "https://schultzenator.github.io/dispatch-lab-agentic/",
+   "network_url": "https://schultzenator.github.io/dispatch-lab-agentic/dispatch_lab",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 5,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 5,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Handshake",
+   "site": "https://tqthinh704.github.io/handshake-agentic-web/",
+   "network_url": "https://tqthinh704.github.io/handshake-agentic-web/handshake",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 4,
+   "actions": 5,
+   "peers": 3,
+   "mcps": 0,
+   "flags": [],
+   "reference_runtime": false,
+   "probe": {
+    "completed": true,
+    "agents": 4,
+    "model_requests": 6,
+    "unavailable": 5,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "ZeroBots",
+   "site": "https://zerobots.network/agentic/",
+   "network_url": "https://zerobots.network/agentic/zerobots",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 2,
+   "actions": 0,
+   "peers": 0,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 2,
+    "model_requests": 3,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  },
+  {
+   "name": "Fair Drop",
+   "site": "https://fairdrop.zerobots.network/",
+   "network_url": "https://fairdrop.zerobots.network/fair_drop",
+   "verdict": "runs",
+   "reason": "",
+   "agents": 1,
+   "actions": 0,
+   "peers": 1,
+   "mcps": 0,
+   "flags": [
+    "cruse"
+   ],
+   "reference_runtime": true,
+   "probe": {
+    "completed": true,
+    "agents": 1,
+    "model_requests": 2,
+    "unavailable": 0,
+    "error": null
+   },
+   "findings": []
+  }
+ ]
+}

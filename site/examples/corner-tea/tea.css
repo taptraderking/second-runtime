@@ -1,0 +1,26 @@
+/* Corner Tea — a sample site. */
+:root { --ink: #1c1917; --muted: #57534e; --line: #e3dccf; --paper: #fbf7ef; --leaf: #1f5f3f; color-scheme: light; }
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; color: var(--ink); background: var(--paper); font: 1rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+main, .bar { width: min(1080px, 100% - 2rem); margin-inline: auto; }
+.bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; padding: 16px 0; font-size: 0.92rem; }
+.brand { font: 700 1.15rem/1.2 "Iowan Old Style", "Palatino Linotype", Georgia, serif; color: var(--ink); text-decoration: none; }
+a { color: var(--leaf); }
+h1 { font: 600 clamp(1.7rem, 1.2rem + 2.4vw, 2.6rem)/1.2 "Iowan Old Style", "Palatino Linotype", Georgia, serif; margin: 0.6em 0 0.3em; max-width: 22ch; }
+h2 { font-size: 1.05rem; margin: 1.4em 0 0.6em; }
+.intro p { max-width: 64ch; color: #33302c; }
+.grid { display: grid; gap: 28px; padding: 12px 0 48px; }
+@media (min-width: 900px) { .grid { grid-template-columns: minmax(0, 1fr) 400px; align-items: start; } }
+.menu { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.menu li { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; align-items: center; padding: 12px 14px; background: #fff; border: 1px solid var(--line); border-radius: 12px; }
+.menu strong { font-size: 1.02rem; }
+.menu p { grid-column: 1; margin: 0; font-size: 0.9rem; color: var(--muted); }
+.menu button, .basket button { padding: 8px 14px; font: inherit; font-weight: 650; color: #fff; cursor: pointer; background: var(--leaf); border: 1px solid var(--leaf); border-radius: 9px; }
+.menu button { grid-column: 2; grid-row: 1 / span 2; }
+.menu button:disabled, .basket button:disabled { opacity: 0.5; cursor: not-allowed; }
+.basket { padding: 14px; background: #fff; border: 1px solid var(--line); border-radius: 12px; }
+.basket ul { margin: 0 0 10px; padding-left: 1.2em; }
+.basket .total { font-weight: 700; }
+.basket .done { color: var(--leaf); font-weight: 650; }
+:focus-visible { outline: 3px solid #6aa884; outline-offset: 2px; }
+#assistant.sr { --sr-accent: var(--leaf); --sr-line: var(--line); --sr-soft: #f3eee3; --sr-user: #e3f0e8; }

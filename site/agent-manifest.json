@@ -1,0 +1,81 @@
+{
+  "brand": "Second Runtime",
+  "networks": [
+    {
+      "name": "second_runtime_lab",
+      "front_man": "lab_guide",
+      "hocon": "./second_runtime_lab.network.json",
+      "description": "Checks whether a published agent network also runs on a second, independent runtime, explains each finding with its rule in the specification, and answers questions about the open agentic web spec.",
+      "tags": [
+        "infrastructure",
+        "portability",
+        "runtime"
+      ],
+      "sample_queries": [
+        "Check the Corner Tea sample site.",
+        "Why is this network only partly portable, and how do I fix it?",
+        "What does the spec say about asking the visitor before another site is contacted?",
+        "How many of the listed agentic websites run on a second runtime?",
+        "Ask the loaded site what it can do.",
+        "Forget everything this page saved in my browser."
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "browser://demo",
+    "mock": true,
+    "byok_router": "https://openrouter.ai/api/v1",
+    "note": "With no key, a scripted demo model in the page drives the real runtime. With the visitor's own key, model requests go straight from the browser to the router the visitor chooses."
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "The agents contact another site only through the named link site_under_test, at the address the visitor enters in the lab, after a consent card."
+  },
+  "runtime": {
+    "name": "Second Runtime",
+    "version": "0.1.0",
+    "profile": "MVP Profile 0.3",
+    "module": "./runtime/second-runtime.js"
+  },
+  "actions": {
+    "version": 1,
+    "agentTools": [
+      "get_lab_state",
+      "check_site",
+      "run_probe",
+      "get_report",
+      "explain_finding",
+      "get_census",
+      "search_spec",
+      "show_section",
+      "forget_everything"
+    ],
+    "effects": {
+      "read": [
+        "get_lab_state",
+        "get_report",
+        "explain_finding",
+        "get_census",
+        "search_spec"
+      ],
+      "write": [
+        "check_site",
+        "run_probe",
+        "show_section"
+      ],
+      "irreversible": [
+        "forget_everything"
+      ]
+    }
+  },
+  "theme": {
+    "primary": "#1d4ed8"
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "direct_byok": true
+  }
+}

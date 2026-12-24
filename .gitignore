@@ -1,0 +1,4 @@
+_upstream/
+node_modules/
+*.log
+.tmp/
