@@ -2,6 +2,8 @@
 
 **A web standard is real when a second runtime can run it.**
 
+**Live site:** https://taptraderking.github.io/second-runtime/ · **Network address for other agentic sites:** `https://taptraderking.github.io/second-runtime/second_runtime_lab`
+
 At least nine in ten open agentic websites today ship the same reference runtime (264 of the 291 sites on the challenge's list that answered on 24 Dec 2026). Second Runtime is another one: an independent browser runtime for the open agentic web, written against the public specification ([MVP Profile 0.3](https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/worldwide_agentic_web_mvp_spec.md)), in one readable file with no dependencies and no build step.
 
 The site built around it is a lab. Give it the address of any agentic website and it reads that site's published files (after asking you), says whether the network is portable to a second runtime and why, and runs it. The lab is itself an open agentic website: three agents, described in JSON, operate the page through nine registered actions.
