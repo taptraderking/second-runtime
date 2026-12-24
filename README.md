@@ -40,15 +40,15 @@ Until you add a key, a *scripted demo model* answers. It is honest about it, and
 
 ## Evidence
 
-**Official conformance check: PASS.** The challenge's own script (`conformance/check_site.mjs`, the one judges run) was run against the locally served site on 24 Dec 2026:
+**Official conformance check: PASS on the live site.** The challenge's own script (`conformance/check_site.mjs`, the one judges run) was run against the deployed site on 25 Dec 2026:
 
 ```
-node _upstream/agentic-web/conformance/check_site.mjs http://127.0.0.1:8787/ --local-site --chrome "<path to a Chromium browser>"
+node conformance/check_site.mjs https://taptraderking.github.io/second-runtime/ --chrome "<path to a Chromium browser>"
 ```
 
-`Result: PASS. The files and the page meet the Stage 1 criteria.` Every file check passed, and so did P1 (runs the published network on a model), P3 (grounded capability), P4 (asks before the irreversible action; No ran nothing), P5 (partner) and P6 (the key goes only to the model router). P2, the one real-model request, was skipped because no provider key was set. The Corner Tea sample passes the same way. Full reports: `evidence/`.
+`Result: PASS. The files and the page meet the Stage 1 criteria.` Every file check passed, including S2 (HTTPS), and so did P1 (runs the published network on a model), P3 (grounded capability), P4 (asks before the irreversible action; No ran nothing), P5 (partner) and P6 (the key goes only to the model router). P2, the one real-model request, was skipped because no provider key was set. The Corner Tea sample passed the same way on the locally served copy on 24 Dec 2026. Full reports: `evidence/`.
 
-What that run does not show: a real model accepting the page's requests (set `CONFORMANCE_OPENROUTER_API_KEY` and run again), and the https address (S2 is a WARN on localhost). Run the check again on the deployed URL before submitting.
+What these runs do not show: a real model accepting the page's requests (set `CONFORMANCE_OPENROUTER_API_KEY` and run again).
 
 **Tests: 51, all passing.** `node --test "tests/*.test.mjs"`. They cover the spec's own interoperability list (§6) and the rules the official check says it does not test: argument validation, unknown outcomes, bounded execution, exact-name peer resolution, private-context filtering, fail-closed behaviour, redirects, pinning, MCP consent, and that the key and private values never reach a prompt, a trace or another site. `site/data/spec.json` maps 36 spec sentences to the function and the test that hold them; the page shows that table.
 
